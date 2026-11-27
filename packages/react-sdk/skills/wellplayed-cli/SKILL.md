@@ -322,14 +322,12 @@ export const LiveStepJournalTail = ({ stepId }: { stepId: string }) => {
 
 ### Discriminated payloads
 
-`JournalEntry.payload` is a GraphQL **interface** — clients MUST spread per-type fragments to access typed fields. The 14 concrete payload types are:
+`JournalEntry.payload` is a GraphQL **interface** — clients MUST spread per-type fragments to access typed fields. The 25 concrete payload types are:
 
 | Type | Concrete payload |
 |------|------------------|
 | `rule_engine.advancement_rule.fired` | `RuleEngineAdvancementRuleFiredPayload` |
 | `rule_engine.generation_script.ran` | `RuleEngineGenerationScriptRanPayload` |
-| `rule_engine.seeding_rule.fired` | `RuleEngineSeedingRuleFiredPayload` |
-| `rule_engine.withdrawal_rule.fired` | `RuleEngineWithdrawalRuleFiredPayload` |
 | `rule_engine.cross_step.transferred` | `RuleEngineCrossStepTransferredPayload` |
 | `rule_engine.manual_override` | `RuleEngineManualOverridePayload` |
 | `rule_engine.effect.advance` | `RuleEngineEffectAdvancePayload` |
@@ -338,8 +336,21 @@ export const LiveStepJournalTail = ({ stepId }: { stepId: string }) => {
 | `rule_engine.effect.end_step` | `RuleEngineEffectEndStepPayload` |
 | `rule_engine.effect.create_group` | `RuleEngineEffectCreateGroupPayload` |
 | `rule_engine.effect.emit_seeding_pin` | `RuleEngineEffectEmitSeedingPinPayload` |
+| `tournament.open_pool.match_corrected` | `TournamentOpenPoolMatchCorrectedPayload` |
+| `tournament.open_pool.match_cancelled` | `TournamentOpenPoolMatchCancelledPayload` |
+| `tournament.open_pool.closed` | `TournamentOpenPoolClosedPayload` |
+| `tournament.open_pool.reopened` | `TournamentOpenPoolReopenedPayload` |
+| `leaderboard.feed.reconcile_failed` | `LeaderboardFeedReconcileFailedPayload` |
 | `tournaments.step.generated` | `TournamentsStepGeneratedPayload` |
 | `tournaments.step.reset` | `TournamentsStepResetPayload` |
+| `app.function.executed` | `AppFunctionExecutedPayload` |
+| `app.function.log` | `AppFunctionLogPayload` |
+| `app.function.dead_letter` | `AppFunctionDeadLetterPayload` |
+| `app.audit` | `AppAuditPayload` |
+| `app.config.updated` | `AppConfigUpdatedPayload` |
+| `app.installation.pinned` | `AppInstallationPinnedPayload` |
+| `app.quota.warning` | `AppQuotaWarningPayload` |
+| `webhook.delivery.failed` | `WebhookDeliveryFailedPayload` (a delivery attempt refused because the target or a redirect resolves to a private or reserved address, or after more than 5 redirects; retried with backoff) |
 
 `JournalEntry.actor.context` is also an interface (`JournalActorContextPayload`) — spread per-actor fragments. The 7 concrete actor contexts (one per `JournalActorType`) and their fields:
 
