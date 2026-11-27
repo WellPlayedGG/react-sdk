@@ -239,14 +239,12 @@ The same `JournalFiltersInput` shape is honored. The server filters every event 
 
 ### Discriminated payloads
 
-`JournalEntry.payload` is a GraphQL **interface** — clients MUST spread per-type fragments to access typed fields. The 14 concrete payload types are:
+`JournalEntry.payload` is a GraphQL **interface** — clients MUST spread per-type fragments to access typed fields. The 25 concrete payload types are:
 
 | Type | Concrete payload |
 |------|------------------|
 | `rule_engine.advancement_rule.fired` | `RuleEngineAdvancementRuleFiredPayload` |
 | `rule_engine.generation_script.ran` | `RuleEngineGenerationScriptRanPayload` |
-| `rule_engine.seeding_rule.fired` | `RuleEngineSeedingRuleFiredPayload` |
-| `rule_engine.withdrawal_rule.fired` | `RuleEngineWithdrawalRuleFiredPayload` |
 | `rule_engine.cross_step.transferred` | `RuleEngineCrossStepTransferredPayload` |
 | `rule_engine.manual_override` | `RuleEngineManualOverridePayload` |
 | `rule_engine.effect.advance` | `RuleEngineEffectAdvancePayload` |
@@ -255,8 +253,21 @@ The same `JournalFiltersInput` shape is honored. The server filters every event 
 | `rule_engine.effect.end_step` | `RuleEngineEffectEndStepPayload` |
 | `rule_engine.effect.create_group` | `RuleEngineEffectCreateGroupPayload` |
 | `rule_engine.effect.emit_seeding_pin` | `RuleEngineEffectEmitSeedingPinPayload` |
+| `tournament.open_pool.match_corrected` | `TournamentOpenPoolMatchCorrectedPayload` |
+| `tournament.open_pool.match_cancelled` | `TournamentOpenPoolMatchCancelledPayload` |
+| `tournament.open_pool.closed` | `TournamentOpenPoolClosedPayload` |
+| `tournament.open_pool.reopened` | `TournamentOpenPoolReopenedPayload` |
+| `leaderboard.feed.reconcile_failed` | `LeaderboardFeedReconcileFailedPayload` |
 | `tournaments.step.generated` | `TournamentsStepGeneratedPayload` |
 | `tournaments.step.reset` | `TournamentsStepResetPayload` |
+| `app.function.executed` | `AppFunctionExecutedPayload` |
+| `app.function.log` | `AppFunctionLogPayload` |
+| `app.function.dead_letter` | `AppFunctionDeadLetterPayload` |
+| `app.audit` | `AppAuditPayload` |
+| `app.config.updated` | `AppConfigUpdatedPayload` |
+| `app.installation.pinned` | `AppInstallationPinnedPayload` |
+| `app.quota.warning` | `AppQuotaWarningPayload` |
+| `webhook.delivery.failed` | `WebhookDeliveryFailedPayload` (a delivery attempt refused because the target or a redirect resolves to a private or reserved address, or after more than 5 redirects; retried with backoff) |
 
 `JournalEntry.actor.context` is also an interface (`JournalActorContextPayload`) — spread per-actor fragments. The 7 concrete actor contexts (one per `JournalActorType`) and their fields:
 
@@ -1499,22 +1510,22 @@ Each change sends `TOURNAMENT_TEAM_MEMBER_UPDATED` (the usual team fields plus `
 
 ### Leaderboard scores and seasons
 
-`leaderboardRegisterPlayerScore(input: LeaderboardRegisterPlayerScoreInput!)` needs `organization:leaderboard:register_score` on `organization:leaderboard:{leaderboard_id}`. `score` is now a `Float`.
+`leaderboardRegisterPlayerScore(input: LeaderboardRegisterPlayerScoreInput!)` needs `organization:leaderboard:register_score` on `organization:leaderboard:{leaderboard_id}`. The score goes in `score: PositiveInt` (an integer above 0, as before) or in `value: Float` (any finite number, for 0, decimals and negative changes). Set exactly one of them; both or neither gives `BAD_REQUEST`. Operations that declare `$score: PositiveInt!` keep working unchanged.
 
-| `mode` (`LeaderboardScoreMode`) | `score` means | Rules |
+| `mode` (`LeaderboardScoreMode`) | `score` / `value` means | Rules |
 |---|---|---|
 | `REPLACE` (default) | The new total | Finite and >= 0 (`BAD_REQUEST`) |
-| `INCREMENT` | The change to apply, may be negative | Base is the current total, or the season's starting score for a new entry |
+| `INCREMENT` | The change to apply, negative only through `value` | Base is the current total, or the season's starting score for a new entry |
 
-`seasonId` picks the season to credit (`LEADERBOARD_SEASON_NOT_FOUND` if it is not a season of this leaderboard); without it, the season with `start <= now < end` is used (`LEADERBOARD_NO_ACTIVE_SEASON` between seasons). The entry moves to the highest bucket whose `minScore` <= the total (`LEADERBOARD_NO_BUCKET_FOUND_FOR_SCORE` if none, e.g. a negative total). A new entry counts against the `LEADERBOARD_ENTRIES` limit (`LIMIT_REACHED`). Concurrent writes for the same player are serialised, so `INCREMENT` is safe to call in parallel.
+`seasonId` picks the season to credit (`LEADERBOARD_SEASON_NOT_FOUND` if it is not a season of this leaderboard); without it, the current season is used (`LEADERBOARD_NO_ACTIVE_SEASON` between seasons). The entry moves to the highest bucket whose `minScore` <= the total; a total below every bucket's `minScore` keeps an existing entry in its current bucket, and fails a player's first entry with `LEADERBOARD_NO_BUCKET_FOUND_FOR_SCORE`. A new entry counts against the `LEADERBOARD_ENTRIES` limit (`LIMIT_REACHED`). Concurrent writes for the same player are serialised, so `INCREMENT` is safe to call in parallel.
 
 ```bash
 wellplayed graphql --org my-org \
-  -F input.leaderboardId=<leaderboardId> -F input.playerId=<playerId> -F input.score=-2.5 -F input.mode=INCREMENT \
+  -F input.leaderboardId=<leaderboardId> -F input.playerId=<playerId> -F input.value=-2.5 -F input.mode=INCREMENT \
   'mutation($input: LeaderboardRegisterPlayerScoreInput!) { leaderboardRegisterPlayerScore(input: $input) { score rank leaderboardSeasonBucketId } }'
 ```
 
-`LEADERBOARD_SCORE_REGISTERED` carries `leaderboardId`, `seasonId` (the season actually credited), `bucketId`, `playerProfileId`, `score` (new total) and `organizationId`, plus `mode` (`REPLACE` or `INCREMENT`), `delta` (the change applied to the total) and `teamId` (nullable). Seasons of one leaderboard can no longer overlap: `createLeaderboardSeason` and `updateLeaderboardSeason` fail with `LEADERBOARD_SEASON_OVERLAP` (a season may start exactly when the previous one ends). `leaderboardCurrentPlayerRanking` without `seasonId` reads the season with `start <= now < end`; between seasons it fails with `LEADERBOARD_SEASON_NOT_FOUND`, and `LEADERBOARD_PLAYER_RANKING_NOT_FOUND` means the player has no score in that season.
+`LEADERBOARD_SCORE_REGISTERED` carries `leaderboardId`, `seasonId` (the season actually credited), `bucketId`, `playerProfileId`, `score` (new total) and `organizationId`, plus `mode` (`REPLACE` or `INCREMENT`), `delta` (the change applied to the total) and `teamId` (nullable). Seasons of one leaderboard may overlap. The current season is the one with `start <= now < end`; when several match, the one ending first wins, then the one that started last, then the lowest id. `currentLeaderboardSeason`, `leaderboardRegisterPlayerScore` and `leaderboardCurrentPlayerRanking` without `seasonId`, and feeds without a pinned `seasonId`, all use that season; pin `seasonId` to credit another one. `leaderboardCurrentPlayerRanking` without `seasonId` reads the current season; between seasons it fails with `LEADERBOARD_SEASON_NOT_FOUND`, and `LEADERBOARD_PLAYER_RANKING_NOT_FOUND` means the player has no score in that season.
 
 ### Leaderboard feeds
 
@@ -1551,7 +1562,7 @@ wellplayed graphql --org my-org \
 
 Errors: `PLAYER_ITEM_INSUFFICIENT_QUANTITY` (the message names the item, the available and the requested quantity; nothing is moved), `ITEM_NOT_FOUND`, `PLAYER_NOT_FOUND`, `BAD_REQUEST` (same player on both sides or a repeated item). Webhooks: one `PLAYER_ITEM_UPDATED` per changed row, then `PLAYER_ITEMS_TRANSFERRED` (`fromPlayerId`, `toPlayerId`, `items: [{ itemId, quantity }]`, `organizationId`).
 
-`playerItemsUpdate(playerId, input)` no longer allows overdrafts: each row's new quantity is `set ?? current`, plus `add`, minus `remove`; a negative result fails the whole batch with `PLAYER_ITEM_INSUFFICIENT_QUANTITY`, and an item outside the organization fails with `ITEM_NOT_FOUND`. A row at 0 is kept.
+`playerItemsUpdate(playerId, input)`: each row's new quantity is `set ?? current`, plus `add`, minus `remove`. Removing more than the player holds removes the item and returns it at quantity 0; only `playerItemsTransfer` refuses overdrafts. An item outside the organization fails the whole batch with `ITEM_NOT_FOUND`. A row that lands exactly on 0 is kept.
 
 ## Related skills
 
