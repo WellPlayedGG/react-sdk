@@ -12,13 +12,13 @@ export type Scalars = {
     Int: number,
     URL: any,
     ID: string,
-    Void: any,
     PositiveInt: any,
+    Void: any,
 }
 
 
 /** Payload of a journal entry. Resolved to a concrete @ObjectType per entry type. */
-export type JournalPayload = (AppFunctionExecutedPayload | AppFunctionLogPayload | AppFunctionDeadLetterPayload | AppAuditPayload | AppConfigUpdatedPayload | AppInstallationPinnedPayload | AppQuotaWarningPayload | RuleEngineAdvancementRuleFiredPayload | RuleEngineCrossStepTransferredPayload | RuleEngineEffectAdvancePayload | RuleEngineEffectCreateGroupPayload | RuleEngineEffectEliminatePayload | RuleEngineEffectEmitSeedingPinPayload | RuleEngineEffectEndStepPayload | RuleEngineEffectSetMetadataPayload | RuleEngineGenerationScriptRanPayload | RuleEngineManualOverridePayload | LeaderboardFeedReconcileFailedPayload | TournamentOpenPoolMatchCorrectedPayload | TournamentOpenPoolMatchCancelledPayload | TournamentOpenPoolClosedPayload | TournamentOpenPoolReopenedPayload | TournamentsStepResetPayload | TournamentsStepGeneratedPayload) & { __isUnion?: true }
+export type JournalPayload = (AppFunctionExecutedPayload | AppFunctionLogPayload | AppFunctionDeadLetterPayload | AppAuditPayload | AppConfigUpdatedPayload | AppInstallationPinnedPayload | AppQuotaWarningPayload | RuleEngineAdvancementRuleFiredPayload | RuleEngineCrossStepTransferredPayload | RuleEngineEffectAdvancePayload | RuleEngineEffectCreateGroupPayload | RuleEngineEffectEliminatePayload | RuleEngineEffectEmitSeedingPinPayload | RuleEngineEffectEndStepPayload | RuleEngineEffectSetMetadataPayload | RuleEngineGenerationScriptRanPayload | RuleEngineManualOverridePayload | LeaderboardFeedReconcileFailedPayload | TournamentOpenPoolMatchCorrectedPayload | TournamentOpenPoolMatchCancelledPayload | TournamentOpenPoolClosedPayload | TournamentOpenPoolReopenedPayload | WebhookDeliveryFailedPayload | TournamentsStepResetPayload | TournamentsStepGeneratedPayload) & { __isUnion?: true }
 
 
 /** Actor-context payload, resolved to a concrete @ObjectType per actor type. */
@@ -2973,6 +2973,26 @@ export interface OpenidConfiguration {
 }
 
 
+/** Journal payload written when a webhook delivery attempt is refused: the target, or a redirect it answered with, points to a private or reserved address, or the target redirected more than 5 times. The attempt is retried with backoff. */
+export interface WebhookDeliveryFailedPayload {
+    /** GraphQL __typename of the concrete payload class. */
+    _typename: Scalars['String']
+    /** ID of the webhook, or of the app webhook. */
+    webhookId: Scalars['ID']
+    /** Event type the delivery carried. */
+    eventType: Scalars['String']
+    /** Value of the WP-Webhook-Message-Id header, the same on every attempt. */
+    messageId: Scalars['String']
+    /** Number of this attempt, from 1. */
+    attempt: Scalars['Int']
+    /** Number of attempts allowed. */
+    maxAttempts: Scalars['Int']
+    /** Why the attempt was refused. */
+    reason: Scalars['String']
+    __typename: 'WebhookDeliveryFailedPayload'
+}
+
+
 /** A webhook endpoint configured to receive event notifications for an organization */
 export interface Webhook {
     /** Unique identifier of the webhook */
@@ -5081,7 +5101,7 @@ export interface Event {
     tournamentId: (Scalars['ID'] | null)
     /** Identifier of the registration series this event belongs to */
     registrationSeriesId: (Scalars['ID'] | null)
-    /** Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS. */
+    /** Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets". */
     decryptionKey: Scalars['String']
     /** The venue where this event is taking place */
     venue: (EventVenue | null)
@@ -5127,7 +5147,7 @@ export interface EventWithUserReservation {
     tournamentId: (Scalars['ID'] | null)
     /** Identifier of the registration series this event belongs to */
     registrationSeriesId: (Scalars['ID'] | null)
-    /** Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS. */
+    /** Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets". */
     decryptionKey: Scalars['String']
     /** The venue where this event is taking place */
     venue: (EventVenue | null)
@@ -7327,6 +7347,7 @@ export interface JournalPayloadGenqlSelection{
     on_TournamentOpenPoolMatchCancelledPayload?: TournamentOpenPoolMatchCancelledPayloadGenqlSelection
     on_TournamentOpenPoolClosedPayload?: TournamentOpenPoolClosedPayloadGenqlSelection
     on_TournamentOpenPoolReopenedPayload?: TournamentOpenPoolReopenedPayloadGenqlSelection
+    on_WebhookDeliveryFailedPayload?: WebhookDeliveryFailedPayloadGenqlSelection
     on_TournamentsStepResetPayload?: TournamentsStepResetPayloadGenqlSelection
     on_TournamentsStepGeneratedPayload?: TournamentsStepGeneratedPayloadGenqlSelection
     __typename?: boolean | number
@@ -10353,6 +10374,27 @@ export interface OpenidConfigurationGenqlSelection{
 }
 
 
+/** Journal payload written when a webhook delivery attempt is refused: the target, or a redirect it answered with, points to a private or reserved address, or the target redirected more than 5 times. The attempt is retried with backoff. */
+export interface WebhookDeliveryFailedPayloadGenqlSelection{
+    /** GraphQL __typename of the concrete payload class. */
+    _typename?: boolean | number
+    /** ID of the webhook, or of the app webhook. */
+    webhookId?: boolean | number
+    /** Event type the delivery carried. */
+    eventType?: boolean | number
+    /** Value of the WP-Webhook-Message-Id header, the same on every attempt. */
+    messageId?: boolean | number
+    /** Number of this attempt, from 1. */
+    attempt?: boolean | number
+    /** Number of attempts allowed. */
+    maxAttempts?: boolean | number
+    /** Why the attempt was refused. */
+    reason?: boolean | number
+    __typename?: boolean | number
+    __scalar?: boolean | number
+}
+
+
 /** A webhook endpoint configured to receive event notifications for an organization */
 export interface WebhookGenqlSelection{
     /** Unique identifier of the webhook */
@@ -12446,7 +12488,7 @@ export interface EventGenqlSelection{
     tournamentId?: boolean | number
     /** Identifier of the registration series this event belongs to */
     registrationSeriesId?: boolean | number
-    /** Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS. */
+    /** Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets". */
     decryptionKey?: boolean | number
     /** The venue where this event is taking place */
     venue?: EventVenueGenqlSelection
@@ -12489,7 +12531,7 @@ export interface EventInterfaceGenqlSelection{
     tournamentId?: boolean | number
     /** Identifier of the registration series this event belongs to */
     registrationSeriesId?: boolean | number
-    /** Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS. */
+    /** Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets". */
     decryptionKey?: boolean | number
     /** The venue where this event is taking place */
     venue?: EventVenueGenqlSelection
@@ -12534,7 +12576,7 @@ export interface EventWithUserReservationGenqlSelection{
     tournamentId?: boolean | number
     /** Identifier of the registration series this event belongs to */
     registrationSeriesId?: boolean | number
-    /** Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS. */
+    /** Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets". */
     decryptionKey?: boolean | number
     /** The venue where this event is taking place */
     venue?: EventVenueGenqlSelection
@@ -14856,7 +14898,7 @@ status?: EventsQueryStatus,
 showNotVisible?: (Scalars['Boolean'] | null),
 /** Filter events by specific players and their statuses */
 filterByPlayers?: (EventsQueryPlayerIdWithTeamStatusInput[] | null),
-/** Filter events held in these venues */
+/** Filter events held in these venues; an empty list applies no venue filter */
 venueIds?: (Scalars['ID'][] | null),
 /** Keep events that end after this time */
 from?: (Scalars['DateTime'] | null),
@@ -15531,8 +15573,10 @@ export interface LeaderboardRegisterPlayerScoreInput {
 leaderboardId: Scalars['ID'],
 /** ID of the player to register the score for */
 playerId: Scalars['ID'],
-/** The score value to register: the new total with REPLACE (at least 0), the change to apply with INCREMENT */
-score: Scalars['Float'],
+/** The score as a positive integer: the new total with REPLACE, the amount to add with INCREMENT. Set exactly one of score and value */
+score?: (Scalars['PositiveInt'] | null),
+/** The score as any finite number, for 0, decimals and negative INCREMENT changes: the new total with REPLACE (at least 0), the change to apply with INCREMENT. Set exactly one of score and value */
+value?: (Scalars['Float'] | null),
 /** How the score is applied to the current total */
 mode?: LeaderboardScoreMode,
 /** Season to credit; if not set, the season active at the time of the call */
@@ -17207,7 +17251,7 @@ itemId: Scalars['ID'],
 set?: (Scalars['Int'] | null),
 /** Add this amount to the current quantity */
 add?: (Scalars['Int'] | null),
-/** Remove this amount from the current quantity */
+/** Remove this amount from the current quantity; removing more than the player holds removes the item (quantity 0) */
 remove?: (Scalars['Int'] | null)}
 
 
@@ -17666,7 +17710,7 @@ export interface SubscriptionGenqlSelection{
 }
 
 
-    const JournalPayload_possibleTypes: string[] = ['AppFunctionExecutedPayload','AppFunctionLogPayload','AppFunctionDeadLetterPayload','AppAuditPayload','AppConfigUpdatedPayload','AppInstallationPinnedPayload','AppQuotaWarningPayload','RuleEngineAdvancementRuleFiredPayload','RuleEngineCrossStepTransferredPayload','RuleEngineEffectAdvancePayload','RuleEngineEffectCreateGroupPayload','RuleEngineEffectEliminatePayload','RuleEngineEffectEmitSeedingPinPayload','RuleEngineEffectEndStepPayload','RuleEngineEffectSetMetadataPayload','RuleEngineGenerationScriptRanPayload','RuleEngineManualOverridePayload','LeaderboardFeedReconcileFailedPayload','TournamentOpenPoolMatchCorrectedPayload','TournamentOpenPoolMatchCancelledPayload','TournamentOpenPoolClosedPayload','TournamentOpenPoolReopenedPayload','TournamentsStepResetPayload','TournamentsStepGeneratedPayload']
+    const JournalPayload_possibleTypes: string[] = ['AppFunctionExecutedPayload','AppFunctionLogPayload','AppFunctionDeadLetterPayload','AppAuditPayload','AppConfigUpdatedPayload','AppInstallationPinnedPayload','AppQuotaWarningPayload','RuleEngineAdvancementRuleFiredPayload','RuleEngineCrossStepTransferredPayload','RuleEngineEffectAdvancePayload','RuleEngineEffectCreateGroupPayload','RuleEngineEffectEliminatePayload','RuleEngineEffectEmitSeedingPinPayload','RuleEngineEffectEndStepPayload','RuleEngineEffectSetMetadataPayload','RuleEngineGenerationScriptRanPayload','RuleEngineManualOverridePayload','LeaderboardFeedReconcileFailedPayload','TournamentOpenPoolMatchCorrectedPayload','TournamentOpenPoolMatchCancelledPayload','TournamentOpenPoolClosedPayload','TournamentOpenPoolReopenedPayload','WebhookDeliveryFailedPayload','TournamentsStepResetPayload','TournamentsStepGeneratedPayload']
     export const isJournalPayload = (obj?: { __typename?: any } | null): obj is JournalPayload => {
       if (!obj?.__typename) throw new Error('__typename is missing in "isJournalPayload"')
       return JournalPayload_possibleTypes.includes(obj.__typename)
@@ -19110,6 +19154,14 @@ export interface SubscriptionGenqlSelection{
     export const isOpenidConfiguration = (obj?: { __typename?: any } | null): obj is OpenidConfiguration => {
       if (!obj?.__typename) throw new Error('__typename is missing in "isOpenidConfiguration"')
       return OpenidConfiguration_possibleTypes.includes(obj.__typename)
+    }
+    
+
+
+    const WebhookDeliveryFailedPayload_possibleTypes: string[] = ['WebhookDeliveryFailedPayload']
+    export const isWebhookDeliveryFailedPayload = (obj?: { __typename?: any } | null): obj is WebhookDeliveryFailedPayload => {
+      if (!obj?.__typename) throw new Error('__typename is missing in "isWebhookDeliveryFailedPayload"')
+      return WebhookDeliveryFailedPayload_possibleTypes.includes(obj.__typename)
     }
     
 

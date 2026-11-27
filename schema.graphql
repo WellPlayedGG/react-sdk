@@ -2502,7 +2502,7 @@ type Event implements EventInterface {
   createdById: ID!
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -2802,7 +2802,7 @@ interface EventInterface {
   createdById: ID!
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -3990,7 +3990,7 @@ type EventWithUserReservation implements EventInterface {
   createdById: ID!
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -4086,7 +4086,9 @@ input EventsQuery {
   """Filter events linked to this tournament"""
   tournamentId: ID
 
-  """Filter events held in these venues"""
+  """
+  Filter events held in these venues; an empty list applies no venue filter
+  """
   venueIds: [ID!]
 }
 
@@ -5436,14 +5438,19 @@ input LeaderboardRegisterPlayerScoreInput {
   playerId: ID!
 
   """
-  The score value to register: the new total with REPLACE (at least 0), the change to apply with INCREMENT
+  The score as a positive integer: the new total with REPLACE, the amount to add with INCREMENT. Set exactly one of score and value
   """
-  score: Float!
+  score: PositiveInt
 
   """
   Season to credit; if not set, the season active at the time of the call
   """
   seasonId: ID
+
+  """
+  The score as any finite number, for 0, decimals and negative INCREMENT changes: the new total with REPLACE (at least 0), the change to apply with INCREMENT. Set exactly one of score and value
+  """
+  value: Float
 }
 
 enum LeaderboardScoreCalculationType {
@@ -9234,7 +9241,9 @@ input PlayerItemsUpdateItemInput {
   """ID of the item to update"""
   itemId: ID!
 
-  """Remove this amount from the current quantity"""
+  """
+  Remove this amount from the current quantity; removing more than the player holds removes the item (quantity 0)
+  """
   remove: Int
 
   """Set the quantity to this exact value"""
@@ -14244,6 +14253,32 @@ type WebhookCallbackActorContext implements JournalActorContextPayload {
   deliveryId: ID!
 
   """UUID of the configured webhook the callback is associated with."""
+  webhookId: ID!
+}
+
+"""
+Journal payload written when a webhook delivery attempt is refused: the target, or a redirect it answered with, points to a private or reserved address, or the target redirected more than 5 times. The attempt is retried with backoff.
+"""
+type WebhookDeliveryFailedPayload implements JournalPayload {
+  """GraphQL __typename of the concrete payload class."""
+  _typename: String!
+
+  """Number of this attempt, from 1."""
+  attempt: Int!
+
+  """Event type the delivery carried."""
+  eventType: String!
+
+  """Number of attempts allowed."""
+  maxAttempts: Int!
+
+  """Value of the WP-Webhook-Message-Id header, the same on every attempt."""
+  messageId: String!
+
+  """Why the attempt was refused."""
+  reason: String!
+
+  """ID of the webhook, or of the app webhook."""
   webhookId: ID!
 }
 

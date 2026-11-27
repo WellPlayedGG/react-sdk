@@ -3818,6 +3818,32 @@ type OpenidConfiguration {
 }
 
 """
+Journal payload written when a webhook delivery attempt is refused: the target, or a redirect it answered with, points to a private or reserved address, or the target redirected more than 5 times. The attempt is retried with backoff.
+"""
+type WebhookDeliveryFailedPayload implements JournalPayload {
+  """GraphQL __typename of the concrete payload class."""
+  _typename: String!
+
+  """ID of the webhook, or of the app webhook."""
+  webhookId: ID!
+
+  """Event type the delivery carried."""
+  eventType: String!
+
+  """Value of the WP-Webhook-Message-Id header, the same on every attempt."""
+  messageId: String!
+
+  """Number of this attempt, from 1."""
+  attempt: Int!
+
+  """Number of attempts allowed."""
+  maxAttempts: Int!
+
+  """Why the attempt was refused."""
+  reason: String!
+}
+
+"""
 A webhook endpoint configured to receive event notifications for an organization
 """
 type Webhook {
@@ -6682,7 +6708,7 @@ type Event implements EventInterface {
   registrationSeriesId: ID
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -6743,7 +6769,7 @@ interface EventInterface {
   registrationSeriesId: ID
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -6804,7 +6830,7 @@ type EventWithUserReservation implements EventInterface {
   registrationSeriesId: ID
 
   """
-  Private key for checking ticket QR codes offline. Reading it requires the organization:event:ticket:verify permission on this event; otherwise the field fails with MISSING_PERMISSIONS.
+  Private key for checking ticket QR codes offline. Only callers with the organization:event:ticket:verify permission on this event get the key; every other caller gets an empty string, so an empty value means "no permission to verify tickets".
   """
   decryptionKey: String!
 
@@ -10172,7 +10198,9 @@ input EventsQuery {
   """Filter events by specific players and their statuses"""
   filterByPlayers: [EventsQueryPlayerIdWithTeamStatusInput!]
 
-  """Filter events held in these venues"""
+  """
+  Filter events held in these venues; an empty list applies no venue filter
+  """
   venueIds: [ID!]
 
   """Keep events that end after this time"""
@@ -11344,9 +11372,14 @@ input LeaderboardRegisterPlayerScoreInput {
   playerId: ID!
 
   """
-  The score value to register: the new total with REPLACE (at least 0), the change to apply with INCREMENT
+  The score as a positive integer: the new total with REPLACE, the amount to add with INCREMENT. Set exactly one of score and value
   """
-  score: Float!
+  score: PositiveInt
+
+  """
+  The score as any finite number, for 0, decimals and negative INCREMENT changes: the new total with REPLACE (at least 0), the change to apply with INCREMENT. Set exactly one of score and value
+  """
+  value: Float
 
   """How the score is applied to the current total"""
   mode: LeaderboardScoreMode! = REPLACE
@@ -11356,6 +11389,9 @@ input LeaderboardRegisterPlayerScoreInput {
   """
   seasonId: ID
 }
+
+"""Integers that will have a value greater than 0."""
+scalar PositiveInt
 
 """
 REPLACE sets the total to the given score; INCREMENT adds the given score to the total
@@ -13692,7 +13728,9 @@ input PlayerItemsUpdateItemInput {
   """Add this amount to the current quantity"""
   add: Int
 
-  """Remove this amount from the current quantity"""
+  """
+  Remove this amount from the current quantity; removing more than the player holds removes the item (quantity 0)
+  """
   remove: Int
 }
 
@@ -14275,9 +14313,6 @@ input GuestLinkCreateInput {
   data: String
   revokePrevious: Boolean! = false
 }
-
-"""Integers that will have a value greater than 0."""
-scalar PositiveInt
 
 """id, or playerId with an optional purpose"""
 input GuestLinkRevokeInput {

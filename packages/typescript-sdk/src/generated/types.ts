@@ -63,76 +63,76 @@ export default {
         229,
         242,
         243,
-        252,
-        257,
-        265,
-        269,
-        273,
-        275,
-        279,
-        281,
-        285,
-        287,
-        289,
-        291,
+        253,
+        258,
+        266,
+        270,
+        274,
+        276,
+        280,
+        282,
+        286,
+        288,
+        290,
         292,
-        294,
-        300,
-        302,
-        305,
-        308,
-        311,
-        313,
-        315,
-        318,
-        321,
-        323,
+        293,
+        295,
+        301,
+        303,
+        306,
+        309,
+        312,
+        314,
+        316,
+        319,
+        322,
         324,
-        327,
-        330,
-        335,
-        337,
-        341,
-        343,
-        345,
+        325,
+        328,
+        331,
+        336,
+        338,
+        342,
+        344,
         346,
         347,
-        366,
-        368,
-        383,
-        390,
-        395,
-        397,
+        348,
+        367,
+        369,
+        384,
+        391,
+        396,
         398,
         399,
-        407,
+        400,
         408,
         409,
-        420,
+        410,
         421,
-        435,
-        438,
+        422,
+        436,
         439,
-        457,
+        440,
         458,
         459,
-        463,
-        487,
-        500,
-        502,
-        545,
-        552,
+        460,
+        464,
+        488,
+        501,
+        503,
+        546,
         553,
         554,
-        565,
-        568,
+        555,
+        566,
         569,
-        592,
-        595,
-        656,
-        657,
-        706,
-        769
+        570,
+        593,
+        594,
+        597,
+        658,
+        659,
+        708
     ],
     "types": {
         "JournalPayload": {
@@ -205,11 +205,14 @@ export default {
             "on_TournamentOpenPoolReopenedPayload": [
                 220
             ],
+            "on_WebhookDeliveryFailedPayload": [
+                245
+            ],
             "on_TournamentsStepResetPayload": [
-                248
+                249
             ],
             "on_TournamentsStepGeneratedPayload": [
-                249
+                250
             ],
             "__typename": [
                 1
@@ -221,25 +224,25 @@ export default {
                 1
             ],
             "on_AdminActorContext": [
-                442
-            ],
-            "on_PlayerActorContext": [
                 443
             ],
-            "on_SystemActorContext": [
+            "on_PlayerActorContext": [
                 444
             ],
-            "on_MarketplaceModuleActorContext": [
+            "on_SystemActorContext": [
                 445
             ],
-            "on_ApiClientActorContext": [
+            "on_MarketplaceModuleActorContext": [
                 446
             ],
-            "on_WebhookCallbackActorContext": [
+            "on_ApiClientActorContext": [
                 447
             ],
-            "on_SimulationActorContext": [
+            "on_WebhookCallbackActorContext": [
                 448
+            ],
+            "on_SimulationActorContext": [
+                449
             ],
             "__typename": [
                 1
@@ -312,7 +315,7 @@ export default {
         },
         "OrganizationGroup": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -321,7 +324,7 @@ export default {
                 13
             ],
             "organizationId": [
-                545
+                546
             ],
             "type": [
                 10
@@ -600,7 +603,7 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "conditionType": [
                 33
@@ -649,7 +652,7 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "property": [
                 1
@@ -663,7 +666,7 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "condition": [
                 39
@@ -846,16 +849,16 @@ export default {
         "WebhookEventType": {},
         "OrganizationMember": {
             "id": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "memberId": [
-                545
+                546
             ],
             "permissions": [
                 13
@@ -906,7 +909,7 @@ export default {
         },
         "Tournament": {
             "id": [
-                545
+                546
             ],
             "title": [
                 1
@@ -927,7 +930,7 @@ export default {
                 11
             ],
             "organizationId": [
-                545
+                546
             ],
             "configuration": [
                 45
@@ -939,19 +942,19 @@ export default {
                 11
             ],
             "createdById": [
-                545
+                546
             ],
             "tournamentSeriesId": [
-                545
+                546
             ],
             "visibleAt": [
                 11
             ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "teams": [
-                261,
+                262,
                 {
                     "page": [
                         58,
@@ -963,16 +966,16 @@ export default {
                 }
             ],
             "steps": [
-                264
+                265
             ],
             "createdBy": [
                 75
             ],
             "myTeam": [
-                260
+                261
             ],
             "teamScores": [
-                263
+                264
             ],
             "__typename": [
                 1
@@ -1062,7 +1065,7 @@ export default {
         },
         "PublicOrganizationIdentityProvider": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -1085,10 +1088,10 @@ export default {
         },
         "Organization": {
             "id": [
-                545
+                546
             ],
             "ownerId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -1140,10 +1143,10 @@ export default {
                 1
             ],
             "accountId": [
-                545
+                546
             ],
             "organizationIdentityProviderId": [
-                545
+                546
             ],
             "properties": [
                 70
@@ -1166,7 +1169,7 @@ export default {
         },
         "Player": {
             "id": [
-                545
+                546
             ],
             "username": [
                 1
@@ -1175,10 +1178,10 @@ export default {
                 1
             ],
             "ownerId": [
-                545
+                546
             ],
             "organizationCustomId": [
-                545
+                546
             ],
             "updatedAt": [
                 11
@@ -1238,7 +1241,7 @@ export default {
         },
         "Account": {
             "id": [
-                545
+                546
             ],
             "email": [
                 76
@@ -1257,7 +1260,7 @@ export default {
                         "[String!]"
                     ],
                     "providerIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
@@ -1306,7 +1309,7 @@ export default {
         "Int": {},
         "AppFunctionResult": {
             "executionId": [
-                545
+                546
             ],
             "status": [
                 83
@@ -1363,7 +1366,7 @@ export default {
         "AppConfigType": {},
         "EmailTemplate": {
             "id": [
-                545
+                546
             ],
             "triggerEvent": [
                 49
@@ -1387,7 +1390,7 @@ export default {
                 11
             ],
             "organizationId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -1423,7 +1426,7 @@ export default {
         },
         "GuestProfile": {
             "playerId": [
-                545
+                546
             ],
             "player": [
                 72
@@ -1441,10 +1444,10 @@ export default {
                 90
             ],
             "guardianPlayerIds": [
-                545
+                546
             ],
             "wardPlayerIds": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -1456,7 +1459,7 @@ export default {
         "GuestOrigin": {},
         "GuestLinkContext": {
             "id": [
-                545
+                546
             ],
             "purpose": [
                 1
@@ -1476,7 +1479,7 @@ export default {
                 1
             ],
             "playerId": [
-                545
+                546
             ],
             "origin": [
                 93
@@ -1494,10 +1497,10 @@ export default {
         "GuestSessionOrigin": {},
         "GuestMe": {
             "sessionPlayerId": [
-                545
+                546
             ],
             "actingPlayerId": [
-                545
+                546
             ],
             "origin": [
                 93
@@ -1541,7 +1544,7 @@ export default {
         "GuestLinkStatus": {},
         "GuestLinkCreated": {
             "id": [
-                545
+                546
             ],
             "token": [
                 1
@@ -1566,13 +1569,13 @@ export default {
         },
         "GuestGuardianLink": {
             "id": [
-                545
+                546
             ],
             "guardianPlayerId": [
-                545
+                546
             ],
             "wardPlayerId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -1618,7 +1621,7 @@ export default {
                 1
             ],
             "installationId": [
-                545
+                546
             ],
             "functionName": [
                 1
@@ -1685,7 +1688,7 @@ export default {
                 1
             ],
             "installationId": [
-                545
+                546
             ],
             "functionName": [
                 1
@@ -1720,7 +1723,7 @@ export default {
                 1
             ],
             "installationId": [
-                545
+                546
             ],
             "auditType": [
                 1
@@ -1766,7 +1769,7 @@ export default {
                 1
             ],
             "installationId": [
-                545
+                546
             ],
             "version": [
                 81
@@ -1783,7 +1786,7 @@ export default {
                 1
             ],
             "installationId": [
-                545
+                546
             ],
             "fromVersion": [
                 1
@@ -2335,13 +2338,13 @@ export default {
         },
         "PlatformCdnFile": {
             "id": [
-                545
+                546
             ],
             "platformId": [
-                545
+                546
             ],
             "platformTemplateId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -2440,10 +2443,10 @@ export default {
         },
         "MarketplaceAppRelease": {
             "id": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "version": [
                 1
@@ -2507,10 +2510,10 @@ export default {
         },
         "MarketplaceApp": {
             "id": [
-                545
+                546
             ],
             "organizationAppId": [
-                545
+                546
             ],
             "status": [
                 165
@@ -2561,7 +2564,7 @@ export default {
                 166
             ],
             "allowedOrganizationIds": [
-                545
+                546
             ],
             "reviews": [
                 170,
@@ -2616,16 +2619,16 @@ export default {
         },
         "MarketplaceAppReview": {
             "id": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "rating": [
                 81
@@ -2676,16 +2679,16 @@ export default {
         },
         "MarketplaceAppInstallation": {
             "id": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "installedById": [
-                545
+                546
             ],
             "status": [
                 173
@@ -2763,10 +2766,10 @@ export default {
         },
         "MarketplaceAppPricing": {
             "id": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "type": [
                 178
@@ -2793,7 +2796,7 @@ export default {
         "MarketplacePricingType": {},
         "Configuration": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -2811,10 +2814,10 @@ export default {
                 180
             ],
             "createdById": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -2833,7 +2836,7 @@ export default {
         },
         "LeaderboardSeasonBucketScore": {
             "id": [
-                545
+                546
             ],
             "rank": [
                 17
@@ -2854,10 +2857,10 @@ export default {
                 17
             ],
             "leaderboardSeasonBucketId": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -2893,13 +2896,13 @@ export default {
         },
         "Leaderboard": {
             "id": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "ownerId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -2947,10 +2950,10 @@ export default {
         },
         "LeaderboardSeason": {
             "id": [
-                545
+                546
             ],
             "leaderboardId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -3004,10 +3007,10 @@ export default {
         },
         "LeaderboardSeasonBucket": {
             "id": [
-                545
+                546
             ],
             "seasonId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -3101,7 +3104,7 @@ export default {
         },
         "RuleEngineManualOverrideContext": {
             "overriddenBy": [
-                545
+                546
             ],
             "reason": [
                 1
@@ -3115,13 +3118,13 @@ export default {
                 1
             ],
             "ruleId": [
-                545
+                546
             ],
             "ruleName": [
                 1
             ],
             "ruleSetId": [
-                545
+                546
             ],
             "ruleSetVersion": [
                 81
@@ -3169,10 +3172,10 @@ export default {
                 1
             ],
             "sourceStepId": [
-                545
+                546
             ],
             "targetStepId": [
-                545
+                546
             ],
             "dataSource": [
                 201
@@ -3202,13 +3205,13 @@ export default {
                 203
             ],
             "targetTeamId": [
-                545
+                546
             ],
             "fromStepId": [
-                545
+                546
             ],
             "toStepId": [
-                545
+                546
             ],
             "beforeStatus": [
                 204
@@ -3236,10 +3239,10 @@ export default {
                 203
             ],
             "stepId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "groupOrder": [
                 81
@@ -3262,10 +3265,10 @@ export default {
                 203
             ],
             "targetTeamId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "beforeStatus": [
                 204
@@ -3291,19 +3294,19 @@ export default {
                 203
             ],
             "stepId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "slotIndex": [
                 81
             ],
             "targetTeamId": [
-                545
+                546
             ],
             "applied": [
                 4
@@ -3323,7 +3326,7 @@ export default {
                 203
             ],
             "stepId": [
-                545
+                546
             ],
             "beforeStepStatus": [
                 209
@@ -3353,7 +3356,7 @@ export default {
                 211
             ],
             "targetId": [
-                545
+                546
             ],
             "key": [
                 1
@@ -3380,7 +3383,7 @@ export default {
                 1
             ],
             "stepId": [
-                545
+                546
             ],
             "script": [
                 1
@@ -3406,10 +3409,10 @@ export default {
                 1
             ],
             "ruleId": [
-                545
+                546
             ],
             "overriddenBy": [
-                545
+                546
             ],
             "reason": [
                 1
@@ -3427,7 +3430,7 @@ export default {
                 1
             ],
             "feedId": [
-                545
+                546
             ],
             "sourceKey": [
                 1
@@ -3441,7 +3444,7 @@ export default {
         },
         "OpenPoolJournalScoreRow": {
             "tournamentTeamId": [
-                545
+                546
             ],
             "score": [
                 17
@@ -3461,19 +3464,19 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "matchId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "previousScores": [
                 216
@@ -3490,19 +3493,19 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "matchId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "previousScores": [
                 216
@@ -3525,10 +3528,10 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "cancelledMatchCount": [
                 81
@@ -3542,10 +3545,10 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -3553,19 +3556,19 @@ export default {
         },
         "LeaderboardFeed": {
             "id": [
-                545
+                546
             ],
             "leaderboardId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "seasonId": [
-                545
+                546
             ],
             "winPoints": [
                 17
@@ -3625,7 +3628,7 @@ export default {
         },
         "LeaderboardFeedReconcileResult": {
             "feedId": [
-                545
+                546
             ],
             "sourcesChecked": [
                 81
@@ -3650,7 +3653,7 @@ export default {
         },
         "PublicIdentityProvider": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -3680,10 +3683,10 @@ export default {
         "IdentityProviderAvailability": {},
         "AppRelease": {
             "id": [
-                545
+                546
             ],
             "appId": [
-                545
+                546
             ],
             "version": [
                 1
@@ -3736,7 +3739,7 @@ export default {
                 1
             ],
             "organizationId": [
-                545
+                546
             ],
             "redirectUrls": [
                 1
@@ -3765,10 +3768,10 @@ export default {
                 1
             ],
             "creatorId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -3840,16 +3843,16 @@ export default {
         },
         "AppWebhook": {
             "id": [
-                545
+                546
             ],
             "appId": [
-                545
+                546
             ],
             "installationId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "url": [
                 1
@@ -3875,10 +3878,10 @@ export default {
         },
         "OrganizationAttachedApp": {
             "organizationId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "appId": [
                 1
@@ -3947,10 +3950,10 @@ export default {
                 1
             ],
             "id": [
-                545
+                546
             ],
             "identityProviderId": [
-                545
+                546
             ],
             "configuration": [
                 240
@@ -3959,7 +3962,7 @@ export default {
                 1
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -4051,12 +4054,38 @@ export default {
                 1
             ]
         },
+        "WebhookDeliveryFailedPayload": {
+            "_typename": [
+                1
+            ],
+            "webhookId": [
+                546
+            ],
+            "eventType": [
+                1
+            ],
+            "messageId": [
+                1
+            ],
+            "attempt": [
+                81
+            ],
+            "maxAttempts": [
+                81
+            ],
+            "reason": [
+                1
+            ],
+            "__typename": [
+                1
+            ]
+        },
         "Webhook": {
             "id": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "events": [
                 53
@@ -4079,13 +4108,13 @@ export default {
         },
         "PlayerSkillRating": {
             "id": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "ratingId": [
-                545
+                546
             ],
             "value": [
                 17
@@ -4119,7 +4148,7 @@ export default {
                 1
             ],
             "stepId": [
-                545
+                546
             ],
             "previousStatus": [
                 209
@@ -4131,7 +4160,7 @@ export default {
                 1
             ],
             "cascade": [
-                247
+                248
             ],
             "__typename": [
                 1
@@ -4142,10 +4171,10 @@ export default {
                 1
             ],
             "stepId": [
-                545
+                546
             ],
             "ruleSetId": [
-                545
+                546
             ],
             "groupCount": [
                 81
@@ -4165,13 +4194,13 @@ export default {
         },
         "SeedingPin": {
             "teamId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "slotIndex": [
                 81
@@ -4182,16 +4211,16 @@ export default {
         },
         "TournamentStepGroupRoundGameMatch": {
             "id": [
-                545
+                546
             ],
             "order": [
                 17
             ],
             "status": [
-                252
+                253
             ],
             "tournamentStepGroupRoundGameId": [
-                545
+                546
             ],
             "configuration": [
                 25
@@ -4209,10 +4238,10 @@ export default {
         "MatchStatus": {},
         "TournamentStepGroupRoundGameMatches": {
             "edges": [
-                254
+                255
             ],
             "nodes": [
-                251
+                252
             ],
             "pageInfo": [
                 8
@@ -4229,7 +4258,7 @@ export default {
                 1
             ],
             "node": [
-                251
+                252
             ],
             "__typename": [
                 1
@@ -4248,16 +4277,16 @@ export default {
         },
         "TournamentTeamMemberDto": {
             "id": [
-                545
+                546
             ],
             "status": [
-                257
+                258
             ],
             "tournamentTeamId": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -4266,7 +4295,7 @@ export default {
                 11
             ],
             "team": [
-                260
+                261
             ],
             "__typename": [
                 1
@@ -4275,10 +4304,10 @@ export default {
         "TournamentTeamMemberStatus": {},
         "TeamMembers": {
             "edges": [
-                259
+                260
             ],
             "nodes": [
-                256
+                257
             ],
             "pageInfo": [
                 8
@@ -4295,7 +4324,7 @@ export default {
                 1
             ],
             "node": [
-                256
+                257
             ],
             "__typename": [
                 1
@@ -4303,7 +4332,7 @@ export default {
         },
         "TournamentTeam": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4312,13 +4341,13 @@ export default {
                 1
             ],
             "teamId": [
-                545
+                546
             ],
             "managerId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "status": [
                 59
@@ -4333,10 +4362,10 @@ export default {
                 11
             ],
             "members": [
-                256
+                257
             ],
             "eventReservationId": [
-                545
+                546
             ],
             "customFields": [
                 22,
@@ -4356,10 +4385,10 @@ export default {
         },
         "TournamentTeams": {
             "edges": [
-                262
+                263
             ],
             "nodes": [
-                260
+                261
             ],
             "pageInfo": [
                 8
@@ -4376,7 +4405,7 @@ export default {
                 1
             ],
             "node": [
-                260
+                261
             ],
             "__typename": [
                 1
@@ -4384,7 +4413,7 @@ export default {
         },
         "TournamentTeamScore": {
             "teamId": [
-                545
+                546
             ],
             "score": [
                 17
@@ -4396,7 +4425,7 @@ export default {
                 204
             ],
             "team": [
-                260
+                261
             ],
             "__typename": [
                 1
@@ -4404,10 +4433,10 @@ export default {
         },
         "TournamentStep": {
             "id": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4419,7 +4448,7 @@ export default {
                 17
             ],
             "type": [
-                265
+                266
             ],
             "status": [
                 209
@@ -4428,7 +4457,7 @@ export default {
                 30
             ],
             "seedingOrder": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -4437,16 +4466,16 @@ export default {
                 11
             ],
             "teamScores": [
-                263
+                264
             ],
             "tournament": [
                 57
             ],
             "manualPins": [
-                250
+                251
             ],
             "openPool": [
-                352
+                353
             ],
             "__typename": [
                 1
@@ -4455,7 +4484,7 @@ export default {
         "StepType": {},
         "Tournaments": {
             "edges": [
-                267
+                268
             ],
             "nodes": [
                 57
@@ -4483,7 +4512,7 @@ export default {
         },
         "RegistrationSeries": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4501,7 +4530,7 @@ export default {
                 4
             ],
             "releasePolicy": [
-                269
+                270
             ],
             "createdAt": [
                 11
@@ -4516,10 +4545,10 @@ export default {
         "RegistrationSeriesReleasePolicy": {},
         "RegistrationSeriesPage": {
             "edges": [
-                271
+                272
             ],
             "nodes": [
-                268
+                269
             ],
             "pageInfo": [
                 8
@@ -4536,7 +4565,7 @@ export default {
                 1
             ],
             "node": [
-                268
+                269
             ],
             "__typename": [
                 1
@@ -4544,7 +4573,7 @@ export default {
         },
         "RegistrationSeriesEntry": {
             "kind": [
-                273
+                274
             ],
             "status": [
                 1
@@ -4553,22 +4582,22 @@ export default {
                 4
             ],
             "eventId": [
-                545
+                546
             ],
             "ticketConfigurationId": [
-                545
+                546
             ],
             "reservationId": [
-                545
+                546
             ],
             "waitlistEntryId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "tournamentTeamId": [
-                545
+                546
             ],
             "startsAt": [
                 11
@@ -4583,19 +4612,19 @@ export default {
         "RegistrationSeriesEntryKind": {},
         "TournamentStepGroupRoundGame": {
             "id": [
-                545
+                546
             ],
             "configuration": [
                 26
             ],
             "status": [
-                275
+                276
             ],
             "order": [
                 17
             ],
             "tournamentStepGroupRoundId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -4604,16 +4633,16 @@ export default {
                 11
             ],
             "matches": [
-                251
+                252
             ],
             "gameLinks": [
-                278
+                279
             ],
             "winningGameId": [
-                545
+                546
             ],
             "losingGameId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -4622,7 +4651,7 @@ export default {
         "TournamentGameStatus": {},
         "TournamentStepGroupRound": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4631,7 +4660,7 @@ export default {
                 28
             ],
             "tournamentStepGroupId": [
-                545
+                546
             ],
             "order": [
                 17
@@ -4643,7 +4672,7 @@ export default {
                 11
             ],
             "games": [
-                274
+                275
             ],
             "__typename": [
                 1
@@ -4651,7 +4680,7 @@ export default {
         },
         "TournamentStepGroup": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4663,7 +4692,7 @@ export default {
                 29
             ],
             "tournamentStepId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -4675,7 +4704,7 @@ export default {
                 17
             ],
             "rounds": [
-                276
+                277
             ],
             "__typename": [
                 1
@@ -4683,16 +4712,16 @@ export default {
         },
         "GameLink": {
             "id": [
-                545
+                546
             ],
             "sourceGameId": [
-                545
+                546
             ],
             "targetGameId": [
-                545
+                546
             ],
             "outcome": [
-                279
+                280
             ],
             "__typename": [
                 1
@@ -4701,19 +4730,19 @@ export default {
         "GameLinkOutcome": {},
         "TournamentStepGroupRoundGameMatchScore": {
             "id": [
-                545
+                546
             ],
             "matchId": [
-                545
+                546
             ],
             "teamId": [
-                545
+                546
             ],
             "score": [
                 17
             ],
             "status": [
-                281
+                282
             ],
             "createdAt": [
                 11
@@ -4728,10 +4757,10 @@ export default {
         "MatchScoreStatus": {},
         "TournamentStepGroupRoundGameMatchScores": {
             "edges": [
-                283
+                284
             ],
             "nodes": [
-                280
+                281
             ],
             "pageInfo": [
                 8
@@ -4748,7 +4777,7 @@ export default {
                 1
             ],
             "node": [
-                280
+                281
             ],
             "__typename": [
                 1
@@ -4756,16 +4785,16 @@ export default {
         },
         "TournamentAdmin": {
             "id": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "permissions": [
-                285
+                286
             ],
             "createdAt": [
                 11
@@ -4783,7 +4812,7 @@ export default {
         "TournamentAdminPermissions": {},
         "RuleActionModel": {
             "type": [
-                287
+                288
             ],
             "script": [
                 1
@@ -4795,7 +4824,7 @@ export default {
         "RuleActionType": {},
         "AdvancementRuleModel": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4816,7 +4845,7 @@ export default {
                 1
             ],
             "actions": [
-                286
+                287
             ],
             "autoExecute": [
                 4
@@ -4828,7 +4857,7 @@ export default {
                 4
             ],
             "purpose": [
-                289
+                290
             ],
             "createdAt": [
                 11
@@ -4843,19 +4872,19 @@ export default {
         "AdvancementRulePurpose": {},
         "TiebreakerRuleModel": {
             "id": [
-                545
+                546
             ],
             "order": [
                 81
             ],
             "type": [
-                291
+                292
             ],
             "formula": [
                 1
             ],
             "sortOrder": [
-                292
+                293
             ],
             "__typename": [
                 1
@@ -4865,10 +4894,10 @@ export default {
         "SortOrder": {},
         "ScoringRuleSetModel": {
             "id": [
-                545
+                546
             ],
             "aggregation": [
-                294
+                295
             ],
             "formula": [
                 1
@@ -4886,7 +4915,7 @@ export default {
                 81
             ],
             "tiebreakers": [
-                290
+                291
             ],
             "__typename": [
                 1
@@ -4895,7 +4924,7 @@ export default {
         "ScoreAggregationType": {},
         "GameTemplateModel": {
             "id": [
-                545
+                546
             ],
             "order": [
                 81
@@ -4930,7 +4959,7 @@ export default {
         },
         "RoundTemplateModel": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4939,7 +4968,7 @@ export default {
                 81
             ],
             "gameTemplates": [
-                295
+                296
             ],
             "__typename": [
                 1
@@ -4947,7 +4976,7 @@ export default {
         },
         "GroupTemplateModel": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -4974,7 +5003,7 @@ export default {
                 1
             ],
             "roundTemplates": [
-                296
+                297
             ],
             "__typename": [
                 1
@@ -4982,10 +5011,10 @@ export default {
         },
         "StructureTemplateModel": {
             "id": [
-                545
+                546
             ],
             "groupTemplates": [
-                297
+                298
             ],
             "__typename": [
                 1
@@ -4993,7 +5022,7 @@ export default {
         },
         "CrossStepUsageModel": {
             "type": [
-                300
+                301
             ],
             "condition": [
                 1
@@ -5008,19 +5037,19 @@ export default {
         "CrossStepUsageType": {},
         "CrossStepRuleModel": {
             "id": [
-                545
+                546
             ],
             "sourceStepId": [
-                545
+                546
             ],
             "sourceRelative": [
-                302
+                303
             ],
             "dataSource": [
                 201
             ],
             "usage": [
-                299
+                300
             ],
             "__typename": [
                 1
@@ -5029,7 +5058,7 @@ export default {
         "StepRelativePosition": {},
         "StepRuleSetModel": {
             "id": [
-                545
+                546
             ],
             "version": [
                 81
@@ -5047,16 +5076,16 @@ export default {
                 11
             ],
             "scoringRuleSet": [
-                293
+                294
             ],
             "advancementRules": [
-                288
+                289
             ],
             "crossStepRules": [
-                301
+                302
             ],
             "structureTemplate": [
-                298
+                299
             ],
             "createdAt": [
                 11
@@ -5073,7 +5102,7 @@ export default {
                 1
             ],
             "type": [
-                305
+                306
             ],
             "required": [
                 4
@@ -5091,7 +5120,7 @@ export default {
         "PresetParameterType": {},
         "PresetScriptModel": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -5103,7 +5132,7 @@ export default {
                 1
             ],
             "parameters": [
-                304
+                305
             ],
             "createdAt": [
                 11
@@ -5126,10 +5155,10 @@ export default {
                 1
             ],
             "category": [
-                308
+                309
             ],
             "parameters": [
-                304
+                305
             ],
             "source": [
                 1
@@ -5164,7 +5193,7 @@ export default {
         },
         "ScriptStackFrameModel": {
             "phase": [
-                311
+                312
             ],
             "line": [
                 81
@@ -5191,10 +5220,10 @@ export default {
                 1
             ],
             "code": [
-                313
+                314
             ],
             "phase": [
-                311
+                312
             ],
             "originHelper": [
                 1
@@ -5203,10 +5232,10 @@ export default {
                 1
             ],
             "snippet": [
-                309
+                310
             ],
             "stackFrames": [
-                310
+                311
             ],
             "__typename": [
                 1
@@ -5224,7 +5253,7 @@ export default {
                 1
             ],
             "code": [
-                315
+                316
             ],
             "__typename": [
                 1
@@ -5236,10 +5265,10 @@ export default {
                 4
             ],
             "errors": [
-                312
+                313
             ],
             "warnings": [
-                314
+                315
             ],
             "__typename": [
                 1
@@ -5247,7 +5276,7 @@ export default {
         },
         "SimulatedEffectModel": {
             "type": [
-                318
+                319
             ],
             "description": [
                 1
@@ -5262,16 +5291,16 @@ export default {
                 4
             ],
             "errors": [
-                312
+                313
             ],
             "warnings": [
-                314
+                315
             ],
             "effectsSummary": [
-                317
+                318
             ],
             "partialEffectsSummary": [
-                317
+                318
             ],
             "executionTimeMs": [
                 81
@@ -5285,7 +5314,7 @@ export default {
         },
         "LuaErrorDetailModel": {
             "scriptContextType": [
-                321
+                322
             ],
             "script": [
                 1
@@ -5309,10 +5338,10 @@ export default {
         "ScriptContextType": {},
         "ValidationErrorModel": {
             "id": [
-                545
+                546
             ],
             "code": [
-                323
+                324
             ],
             "message": [
                 1
@@ -5321,13 +5350,13 @@ export default {
                 1
             ],
             "invariantCode": [
-                324
+                325
             ],
             "luaError": [
-                320
+                321
             ],
             "offender": [
-                325
+                326
             ],
             "__typename": [
                 1
@@ -5337,25 +5366,25 @@ export default {
         "InvariantCode": {},
         "InvariantOffenderUnion": {
             "on_RuleOffenderModel": [
-                326
+                327
             ],
             "on_CrossStepRuleOffenderModel": [
-                328
-            ],
-            "on_GameOffenderModel": [
                 329
             ],
-            "on_RoundOffenderModel": [
-                331
+            "on_GameOffenderModel": [
+                330
             ],
-            "on_GroupOffenderModel": [
+            "on_RoundOffenderModel": [
                 332
             ],
-            "on_TeamOffenderModel": [
+            "on_GroupOffenderModel": [
                 333
             ],
-            "on_ScoreRowOffenderModel": [
+            "on_TeamOffenderModel": [
                 334
+            ],
+            "on_ScoreRowOffenderModel": [
+                335
             ],
             "__typename": [
                 1
@@ -5363,10 +5392,10 @@ export default {
         },
         "RuleOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "ruleId": [
-                545
+                546
             ],
             "ruleName": [
                 1
@@ -5381,16 +5410,16 @@ export default {
         "OffenderKind": {},
         "CrossStepRuleOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "crossStepRuleId": [
-                545
+                546
             ],
             "dataSource": [
                 201
             ],
             "usage": [
-                300
+                301
             ],
             "__typename": [
                 1
@@ -5398,10 +5427,10 @@ export default {
         },
         "GameOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "gameId": [
-                545
+                546
             ],
             "groupIndex": [
                 81
@@ -5413,7 +5442,7 @@ export default {
                 81
             ],
             "status": [
-                330
+                331
             ],
             "__typename": [
                 1
@@ -5422,10 +5451,10 @@ export default {
         "GameStatus": {},
         "RoundOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "roundId": [
-                545
+                546
             ],
             "groupIndex": [
                 81
@@ -5439,10 +5468,10 @@ export default {
         },
         "GroupOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "groupId": [
-                545
+                546
             ],
             "groupIndex": [
                 81
@@ -5456,10 +5485,10 @@ export default {
         },
         "TeamOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "teamId": [
-                545
+                546
             ],
             "teamName": [
                 1
@@ -5473,16 +5502,16 @@ export default {
         },
         "ScoreRowOffenderModel": {
             "kind": [
-                327
+                328
             ],
             "scope": [
-                335
+                336
             ],
             "scoreRowId": [
-                545
+                546
             ],
             "teamId": [
-                545
+                546
             ],
             "score": [
                 17
@@ -5500,10 +5529,10 @@ export default {
         "ScoreRowScope": {},
         "InvariantResultModel": {
             "code": [
-                324
+                325
             ],
             "severity": [
-                337
+                338
             ],
             "passed": [
                 4
@@ -5512,7 +5541,7 @@ export default {
                 1
             ],
             "offenders": [
-                325
+                326
             ],
             "__typename": [
                 1
@@ -5521,7 +5550,7 @@ export default {
         "InvariantSeverity": {},
         "RuleFireSummaryModel": {
             "ruleId": [
-                545
+                546
             ],
             "ruleName": [
                 1
@@ -5547,13 +5576,13 @@ export default {
                 81
             ],
             "invariantResults": [
-                336
+                337
             ],
             "errors": [
-                322
+                323
             ],
             "ruleFiredSummary": [
-                338
+                339
             ],
             "__typename": [
                 1
@@ -5561,7 +5590,7 @@ export default {
         },
         "ValidationProgressModel": {
             "stage": [
-                341
+                342
             ],
             "percent": [
                 17
@@ -5588,22 +5617,22 @@ export default {
         "ValidationStage": {},
         "ValidationJobModel": {
             "id": [
-                545
+                546
             ],
             "stepRuleSetId": [
-                545
+                546
             ],
             "status": [
-                343
+                344
             ],
             "stage": [
-                341
+                342
             ],
             "progress": [
-                340
+                341
             ],
             "result": [
-                339
+                340
             ],
             "errorSummary": [
                 1
@@ -5621,10 +5650,10 @@ export default {
         "ValidationJobStatus": {},
         "ValidationEventModel": {
             "id": [
-                545
+                546
             ],
             "jobId": [
-                545
+                546
             ],
             "sequence": [
                 81
@@ -5633,43 +5662,43 @@ export default {
                 11
             ],
             "kind": [
-                345
+                346
             ],
             "summary": [
                 1
             ],
             "ruleId": [
-                545
+                546
             ],
             "crossStepRuleId": [
-                545
+                546
             ],
             "matchId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "roundId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "teamId": [
-                545
+                546
             ],
             "effectType": [
-                346
+                347
             ],
             "statusBefore": [
-                347
+                348
             ],
             "statusAfter": [
-                347
+                348
             ],
             "__typename": [
                 1
@@ -5680,10 +5709,10 @@ export default {
         "ValidationStatus": {},
         "ValidationJobs": {
             "edges": [
-                349
+                350
             ],
             "nodes": [
-                342
+                343
             ],
             "pageInfo": [
                 8
@@ -5700,7 +5729,7 @@ export default {
                 1
             ],
             "node": [
-                342
+                343
             ],
             "__typename": [
                 1
@@ -5708,10 +5737,10 @@ export default {
         },
         "ValidationEvents": {
             "edges": [
-                351
+                352
             ],
             "nodes": [
-                344
+                345
             ],
             "pageInfo": [
                 8
@@ -5728,7 +5757,7 @@ export default {
                 1
             ],
             "node": [
-                344
+                345
             ],
             "__typename": [
                 1
@@ -5762,13 +5791,13 @@ export default {
         },
         "OpenPoolMatchTeam": {
             "teamId": [
-                545
+                546
             ],
             "team": [
-                260
+                261
             ],
             "status": [
-                281
+                282
             ],
             "score": [
                 17
@@ -5779,19 +5808,19 @@ export default {
         },
         "OpenPoolMatch": {
             "id": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "label": [
                 1
@@ -5800,10 +5829,10 @@ export default {
                 81
             ],
             "status": [
-                252
+                253
             ],
             "teams": [
-                353
+                354
             ],
             "createdAt": [
                 11
@@ -5817,10 +5846,10 @@ export default {
         },
         "OpenPoolMatches": {
             "edges": [
-                356
+                357
             ],
             "nodes": [
-                354
+                355
             ],
             "pageInfo": [
                 8
@@ -5837,7 +5866,7 @@ export default {
                 1
             ],
             "node": [
-                354
+                355
             ],
             "__typename": [
                 1
@@ -5845,13 +5874,13 @@ export default {
         },
         "OpenPoolStanding": {
             "teamId": [
-                545
+                546
             ],
             "team": [
-                260
+                261
             ],
             "groupId": [
-                545
+                546
             ],
             "rank": [
                 81
@@ -5883,7 +5912,7 @@ export default {
         },
         "Currency": {
             "id": [
-                545
+                546
             ],
             "symbol": [
                 1
@@ -5901,7 +5930,7 @@ export default {
                 4
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -5918,10 +5947,10 @@ export default {
         },
         "Currencies": {
             "edges": [
-                360
+                361
             ],
             "nodes": [
-                358
+                359
             ],
             "pageInfo": [
                 8
@@ -5938,7 +5967,7 @@ export default {
                 1
             ],
             "node": [
-                358
+                359
             ],
             "__typename": [
                 1
@@ -5946,13 +5975,13 @@ export default {
         },
         "PlayerCurrency": {
             "id": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "currencyId": [
-                545
+                546
             ],
             "balance": [
                 17
@@ -5969,10 +5998,10 @@ export default {
         },
         "PlayerCurrencies": {
             "edges": [
-                363
+                364
             ],
             "nodes": [
-                361
+                362
             ],
             "pageInfo": [
                 8
@@ -5989,7 +6018,7 @@ export default {
                 1
             ],
             "node": [
-                361
+                362
             ],
             "__typename": [
                 1
@@ -6014,16 +6043,16 @@ export default {
         },
         "UserGroupMember": {
             "id": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "status": [
-                366
+                367
             ],
             "createdAt": [
                 11
@@ -6038,13 +6067,13 @@ export default {
         "UserGroupMemberStatus": {},
         "UserGroup": {
             "id": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "managerId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -6053,7 +6082,7 @@ export default {
                 11
             ],
             "status": [
-                368
+                369
             ],
             "locked": [
                 4
@@ -6068,10 +6097,10 @@ export default {
         "UserGroupStatus": {},
         "UserGroups": {
             "edges": [
-                370
+                371
             ],
             "nodes": [
-                367
+                368
             ],
             "pageInfo": [
                 8
@@ -6088,7 +6117,7 @@ export default {
                 1
             ],
             "node": [
-                367
+                368
             ],
             "__typename": [
                 1
@@ -6096,10 +6125,10 @@ export default {
         },
         "UserGroupMembers": {
             "edges": [
-                372
+                373
             ],
             "nodes": [
-                365
+                366
             ],
             "pageInfo": [
                 8
@@ -6116,7 +6145,7 @@ export default {
                 1
             ],
             "node": [
-                365
+                366
             ],
             "__typename": [
                 1
@@ -6141,7 +6170,7 @@ export default {
                 1
             ],
             "position": [
-                373
+                374
             ],
             "__typename": [
                 1
@@ -6149,7 +6178,7 @@ export default {
         },
         "EventVenueSeat": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -6161,10 +6190,10 @@ export default {
                 11
             ],
             "configuration": [
-                374
+                375
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -6172,13 +6201,13 @@ export default {
         },
         "EventVenueSeatsUpdateResult": {
             "updatedSeats": [
-                375
+                376
             ],
             "createdSeats": [
-                375
+                376
             ],
             "deletedSeats": [
-                375
+                376
             ],
             "__typename": [
                 1
@@ -6186,10 +6215,10 @@ export default {
         },
         "EventVenueSeats": {
             "edges": [
-                378
+                379
             ],
             "nodes": [
-                375
+                376
             ],
             "pageInfo": [
                 8
@@ -6206,7 +6235,7 @@ export default {
                 1
             ],
             "node": [
-                375
+                376
             ],
             "__typename": [
                 1
@@ -6222,19 +6251,19 @@ export default {
         },
         "EventReservationTicket": {
             "id": [
-                545
+                546
             ],
             "ticketId": [
-                545
+                546
             ],
             "reservationId": [
-                545
+                546
             ],
             "groupMemberId": [
-                545
+                546
             ],
             "seatId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -6243,7 +6272,7 @@ export default {
                 11
             ],
             "configuration": [
-                379
+                380
             ],
             "__typename": [
                 1
@@ -6251,19 +6280,19 @@ export default {
         },
         "EventReservationTicketWithQrCode": {
             "id": [
-                545
+                546
             ],
             "ticketId": [
-                545
+                546
             ],
             "reservationId": [
-                545
+                546
             ],
             "groupMemberId": [
-                545
+                546
             ],
             "seatId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -6272,7 +6301,7 @@ export default {
                 11
             ],
             "configuration": [
-                379
+                380
             ],
             "qrCode": [
                 1
@@ -6283,13 +6312,13 @@ export default {
         },
         "EventReservation": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
             ],
             "status": [
-                383
+                384
             ],
             "sessionValidUntil": [
                 11
@@ -6301,25 +6330,25 @@ export default {
                 11
             ],
             "eventId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "tickets": [
-                380
+                381
             ],
             "groupStatus": [
-                368
+                369
             ],
             "replacesReservationId": [
-                545
+                546
             ],
             "groupName": [
                 1
             ],
             "tournamentTeamIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -6328,13 +6357,13 @@ export default {
         "EventReservationStatus": {},
         "EventReservationWithTicketsAndQrCode": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
             ],
             "status": [
-                383
+                384
             ],
             "sessionValidUntil": [
                 11
@@ -6346,22 +6375,22 @@ export default {
                 11
             ],
             "eventId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "groupStatus": [
-                368
+                369
             ],
             "replacesReservationId": [
-                545
+                546
             ],
             "groupName": [
                 1
             ],
             "tickets": [
-                381
+                382
             ],
             "__typename": [
                 1
@@ -6369,10 +6398,10 @@ export default {
         },
         "EventReservations": {
             "edges": [
-                386
+                387
             ],
             "nodes": [
-                387
+                388
             ],
             "pageInfo": [
                 8
@@ -6389,7 +6418,7 @@ export default {
                 1
             ],
             "node": [
-                387
+                388
             ],
             "__typename": [
                 1
@@ -6397,13 +6426,13 @@ export default {
         },
         "OmitObjectType": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
             ],
             "status": [
-                383
+                384
             ],
             "sessionValidUntil": [
                 11
@@ -6415,16 +6444,16 @@ export default {
                 11
             ],
             "eventId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "groupStatus": [
-                368
+                369
             ],
             "replacesReservationId": [
-                545
+                546
             ],
             "groupName": [
                 1
@@ -6446,7 +6475,7 @@ export default {
         },
         "EventSeat": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -6458,22 +6487,22 @@ export default {
                 11
             ],
             "configuration": [
-                374
+                375
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "status": [
-                390
+                391
             ],
             "reservedByTicketId": [
-                545
+                546
             ],
             "reservedByReservationId": [
-                545
+                546
             ],
             "reservedByGroupMemberId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -6482,10 +6511,10 @@ export default {
         "EventSeatStatus": {},
         "EventSeats": {
             "edges": [
-                392
+                393
             ],
             "nodes": [
-                389
+                390
             ],
             "pageInfo": [
                 8
@@ -6502,7 +6531,7 @@ export default {
                 1
             ],
             "node": [
-                389
+                390
             ],
             "__typename": [
                 1
@@ -6536,7 +6565,7 @@ export default {
                 81
             ],
             "changeScope": [
-                395
+                396
             ],
             "__typename": [
                 1
@@ -6548,16 +6577,16 @@ export default {
                 18
             ],
             "groupConfiguration": [
-                364
+                365
             ],
             "maxTicketsPerReservation": [
                 17
             ],
             "reservationStatusAfterPayment": [
-                397
+                398
             ],
             "reservationStatusAfterRegistration": [
-                398
+                399
             ],
             "sessionDuration": [
                 17
@@ -6566,16 +6595,16 @@ export default {
                 4
             ],
             "seatAssignmentMode": [
-                399
+                400
             ],
             "allowForMoreTicketsThanGroupMembers": [
                 4
             ],
             "waitlist": [
-                393
+                394
             ],
             "selfService": [
-                394
+                395
             ],
             "__typename": [
                 1
@@ -6586,7 +6615,7 @@ export default {
         "SeatAssignmentMode": {},
         "Event": {
             "id": [
-                545
+                546
             ],
             "title": [
                 1
@@ -6616,28 +6645,28 @@ export default {
                 11
             ],
             "configuration": [
-                396
+                397
             ],
             "eventVenueId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdById": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "decryptionKey": [
                 1
             ],
             "venue": [
-                416
+                417
             ],
             "__typename": [
                 1
@@ -6645,7 +6674,7 @@ export default {
         },
         "EventInterface": {
             "id": [
-                545
+                546
             ],
             "title": [
                 1
@@ -6675,34 +6704,34 @@ export default {
                 11
             ],
             "configuration": [
-                396
+                397
             ],
             "eventVenueId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdById": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "decryptionKey": [
                 1
             ],
             "venue": [
-                416
+                417
             ],
             "on_Event": [
-                400
+                401
             ],
             "on_EventWithUserReservation": [
-                402
+                403
             ],
             "__typename": [
                 1
@@ -6710,7 +6739,7 @@ export default {
         },
         "EventWithUserReservation": {
             "id": [
-                545
+                546
             ],
             "title": [
                 1
@@ -6740,31 +6769,31 @@ export default {
                 11
             ],
             "configuration": [
-                396
+                397
             ],
             "eventVenueId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdById": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "decryptionKey": [
                 1
             ],
             "venue": [
-                416
+                417
             ],
             "myReservation": [
-                384
+                385
             ],
             "__typename": [
                 1
@@ -6772,10 +6801,10 @@ export default {
         },
         "Events": {
             "edges": [
-                404
+                405
             ],
             "nodes": [
-                400
+                401
             ],
             "pageInfo": [
                 8
@@ -6792,7 +6821,7 @@ export default {
                 1
             ],
             "node": [
-                400
+                401
             ],
             "__typename": [
                 1
@@ -6808,7 +6837,7 @@ export default {
         },
         "EventTicketConfiguration": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -6826,7 +6855,7 @@ export default {
                 17
             ],
             "currency": [
-                407
+                408
             ],
             "maxCount": [
                 17
@@ -6838,13 +6867,13 @@ export default {
                 4
             ],
             "eventId": [
-                545
+                546
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "configuration": [
-                405
+                406
             ],
             "startsAt": [
                 11
@@ -6853,19 +6882,19 @@ export default {
                 11
             ],
             "state": [
-                408
+                409
             ],
             "stateReason": [
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "freeCount": [
                 81
             ],
             "effectiveState": [
-                409
+                410
             ],
             "__typename": [
                 1
@@ -6876,7 +6905,7 @@ export default {
         "EventSlotEffectiveState": {},
         "EventCalendarGenerateResult": {
             "events": [
-                400
+                401
             ],
             "createdEventCount": [
                 81
@@ -6904,7 +6933,7 @@ export default {
         },
         "EventVenueSeatType": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -6913,7 +6942,7 @@ export default {
                 1
             ],
             "configuration": [
-                411
+                412
             ],
             "createdAt": [
                 11
@@ -6922,7 +6951,7 @@ export default {
                 11
             ],
             "venueId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -6930,10 +6959,10 @@ export default {
         },
         "EventVenueSeatTypes": {
             "edges": [
-                414
+                415
             ],
             "nodes": [
-                412
+                413
             ],
             "pageInfo": [
                 8
@@ -6950,7 +6979,7 @@ export default {
                 1
             ],
             "node": [
-                412
+                413
             ],
             "__typename": [
                 1
@@ -6966,7 +6995,7 @@ export default {
         },
         "EventVenue": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -6996,10 +7025,10 @@ export default {
                 11
             ],
             "configuration": [
-                415
+                416
             ],
             "organizationId": [
-                545
+                546
             ],
             "timezone": [
                 1
@@ -7010,10 +7039,10 @@ export default {
         },
         "EventVenues": {
             "edges": [
-                418
+                419
             ],
             "nodes": [
-                416
+                417
             ],
             "pageInfo": [
                 8
@@ -7030,7 +7059,7 @@ export default {
                 1
             ],
             "node": [
-                416
+                417
             ],
             "__typename": [
                 1
@@ -7038,31 +7067,31 @@ export default {
         },
         "EventWaitlistEntry": {
             "id": [
-                545
+                546
             ],
             "eventId": [
-                545
+                546
             ],
             "ticketConfigurationId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "quantity": [
                 81
             ],
             "status": [
-                420
+                421
             ],
             "endedReason": [
-                421
+                422
             ],
             "position": [
                 81
             ],
             "offerReservationId": [
-                545
+                546
             ],
             "offerExpiresAt": [
                 11
@@ -7081,10 +7110,10 @@ export default {
         "EventWaitlistEndReason": {},
         "EventWaitlistEntries": {
             "edges": [
-                423
+                424
             ],
             "nodes": [
-                419
+                420
             ],
             "pageInfo": [
                 8
@@ -7101,7 +7130,7 @@ export default {
                 1
             ],
             "node": [
-                419
+                420
             ],
             "__typename": [
                 1
@@ -7109,7 +7138,7 @@ export default {
         },
         "Item": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -7130,10 +7159,10 @@ export default {
                 11
             ],
             "organizationId": [
-                545
+                546
             ],
             "categoryId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7141,10 +7170,10 @@ export default {
         },
         "Items": {
             "edges": [
-                426
+                427
             ],
             "nodes": [
-                424
+                425
             ],
             "pageInfo": [
                 8
@@ -7161,7 +7190,7 @@ export default {
                 1
             ],
             "node": [
-                424
+                425
             ],
             "__typename": [
                 1
@@ -7169,13 +7198,13 @@ export default {
         },
         "PlayerItem": {
             "id": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "itemId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -7195,10 +7224,10 @@ export default {
         },
         "PlayerItems": {
             "edges": [
-                429
+                430
             ],
             "nodes": [
-                427
+                428
             ],
             "pageInfo": [
                 8
@@ -7215,7 +7244,7 @@ export default {
                 1
             ],
             "node": [
-                427
+                428
             ],
             "__typename": [
                 1
@@ -7223,7 +7252,7 @@ export default {
         },
         "ItemCategory": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -7244,7 +7273,7 @@ export default {
                 11
             ],
             "organizationId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7252,10 +7281,10 @@ export default {
         },
         "ItemCategories": {
             "edges": [
-                432
+                433
             ],
             "nodes": [
-                430
+                431
             ],
             "pageInfo": [
                 8
@@ -7272,7 +7301,7 @@ export default {
                 1
             ],
             "node": [
-                430
+                431
             ],
             "__typename": [
                 1
@@ -7280,10 +7309,10 @@ export default {
         },
         "PlayerItemsTransferResult": {
             "from": [
-                427
+                428
             ],
             "to": [
-                427
+                428
             ],
             "__typename": [
                 1
@@ -7291,10 +7320,10 @@ export default {
         },
         "JournalActor": {
             "type": [
-                435
+                436
             ],
             "id": [
-                545
+                546
             ],
             "context": [
                 2
@@ -7309,7 +7338,7 @@ export default {
                 1
             ],
             "id": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7317,40 +7346,40 @@ export default {
         },
         "JournalEntry": {
             "id": [
-                545
+                546
             ],
             "category": [
-                438
+                439
             ],
             "type": [
                 1
             ],
             "severity": [
-                439
+                440
             ],
             "actor": [
-                434
+                435
             ],
             "primaryResource": [
-                436
+                437
             ],
             "secondaryResources": [
-                436
+                437
             ],
             "payload": [
                 0
             ],
             "parentEntryId": [
-                545
+                546
             ],
             "correlationId": [
-                545
+                546
             ],
             "createdAt": [
                 11
             ],
             "children": [
-                440,
+                441,
                 {
                     "first": [
                         17
@@ -7368,10 +7397,10 @@ export default {
         "JournalSeverity": {},
         "JournalEntries": {
             "edges": [
-                441
+                442
             ],
             "nodes": [
-                437
+                438
             ],
             "pageInfo": [
                 8
@@ -7388,7 +7417,7 @@ export default {
                 1
             ],
             "node": [
-                437
+                438
             ],
             "__typename": [
                 1
@@ -7399,7 +7428,7 @@ export default {
                 1
             ],
             "accountId": [
-                545
+                546
             ],
             "accountUsername": [
                 1
@@ -7413,10 +7442,10 @@ export default {
                 1
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7438,13 +7467,13 @@ export default {
                 1
             ],
             "appId": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "installationId": [
-                545
+                546
             ],
             "appName": [
                 1
@@ -7458,7 +7487,7 @@ export default {
                 1
             ],
             "clientId": [
-                545
+                546
             ],
             "clientName": [
                 1
@@ -7472,10 +7501,10 @@ export default {
                 1
             ],
             "webhookId": [
-                545
+                546
             ],
             "deliveryId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7486,7 +7515,7 @@ export default {
                 1
             ],
             "validationJobId": [
-                545
+                546
             ],
             "source": [
                 1
@@ -7508,19 +7537,19 @@ export default {
         },
         "PlatformModuleConfig": {
             "id": [
-                545
+                546
             ],
             "platformId": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "moduleName": [
                 1
             ],
             "props": [
-                449
+                450
             ],
             "createdAt": [
                 11
@@ -7534,10 +7563,10 @@ export default {
         },
         "ModuleTokenDto": {
             "appId": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "moduleName": [
                 1
@@ -7575,10 +7604,10 @@ export default {
                 1
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "appId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7586,13 +7615,13 @@ export default {
         },
         "EntityMetafield": {
             "id": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "appId": [
-                545
+                546
             ],
             "namespace": [
                 1
@@ -7601,7 +7630,7 @@ export default {
                 1
             ],
             "entityId": [
-                545
+                546
             ],
             "key": [
                 1
@@ -7652,16 +7681,16 @@ export default {
                 1
             ],
             "type": [
-                457
-            ],
-            "visibility": [
                 458
             ],
-            "objectType": [
+            "visibility": [
                 459
             ],
+            "objectType": [
+                460
+            ],
             "objectId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -7678,10 +7707,10 @@ export default {
         "ObjectType": {},
         "ObjectMetadataBatchResult": {
             "objectId": [
-                545
+                546
             ],
             "entries": [
-                456
+                457
             ],
             "__typename": [
                 1
@@ -7700,10 +7729,10 @@ export default {
         },
         "CustomFieldDefinitionModel": {
             "id": [
-                545
+                546
             ],
             "objectType": [
-                459
+                460
             ],
             "key": [
                 1
@@ -7715,7 +7744,7 @@ export default {
                 1
             ],
             "type": [
-                463
+                464
             ],
             "required": [
                 4
@@ -7733,7 +7762,7 @@ export default {
                 21
             ],
             "options": [
-                461
+                462
             ],
             "defaultValue": [
                 1
@@ -7757,7 +7786,7 @@ export default {
         "CustomFieldType": {},
         "CustomFieldWithValueModel": {
             "definition": [
-                462
+                463
             ],
             "value": [
                 1
@@ -7768,10 +7797,10 @@ export default {
         },
         "CustomFieldValuesBatchResultModel": {
             "objectId": [
-                545
+                546
             ],
             "fields": [
-                464
+                465
             ],
             "__typename": [
                 1
@@ -7826,7 +7855,7 @@ export default {
         },
         "Platform": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -7838,16 +7867,16 @@ export default {
                 11
             ],
             "configuration": [
-                469
+                470
             ],
             "organizationId": [
-                545
+                546
             ],
             "appId": [
                 1
             ],
             "customDomains": [
-                466
+                467
             ],
             "__typename": [
                 1
@@ -7855,7 +7884,7 @@ export default {
         },
         "PlatformTemplate": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -7873,10 +7902,10 @@ export default {
                 11
             ],
             "ownerId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "public": [
                 4
@@ -7901,19 +7930,19 @@ export default {
         },
         "UserConnectionEvent": {
             "sessionId": [
-                545
+                546
             ],
             "serverId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7921,7 +7950,7 @@ export default {
         },
         "UsersConnectedEvent": {
             "usersConnected": [
-                473
+                474
             ],
             "__typename": [
                 1
@@ -7929,19 +7958,19 @@ export default {
         },
         "UserDisconnectEvent": {
             "sessionId": [
-                545
+                546
             ],
             "serverId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "organizationId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -7949,7 +7978,7 @@ export default {
         },
         "UsersDisconnectedEvent": {
             "usersDisconnected": [
-                475
+                476
             ],
             "__typename": [
                 1
@@ -7968,13 +7997,13 @@ export default {
         },
         "PlayerShopProductPurshase": {
             "id": [
-                545
+                546
             ],
             "playerProfileId": [
-                545
+                546
             ],
             "shopProductId": [
-                545
+                546
             ],
             "quantity": [
                 17
@@ -7991,10 +8020,10 @@ export default {
         },
         "PlayerShopProductPurshasesDto": {
             "edges": [
-                480
+                481
             ],
             "nodes": [
-                478
+                479
             ],
             "pageInfo": [
                 8
@@ -8011,7 +8040,7 @@ export default {
                 1
             ],
             "node": [
-                478
+                479
             ],
             "__typename": [
                 1
@@ -8019,7 +8048,7 @@ export default {
         },
         "ShopCategory": {
             "id": [
-                545
+                546
             ],
             "externalId": [
                 1
@@ -8040,7 +8069,7 @@ export default {
                 11
             ],
             "shopId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -8048,10 +8077,10 @@ export default {
         },
         "ShopCategories": {
             "edges": [
-                483
+                484
             ],
             "nodes": [
-                481
+                482
             ],
             "pageInfo": [
                 8
@@ -8068,7 +8097,7 @@ export default {
                 1
             ],
             "node": [
-                481
+                482
             ],
             "__typename": [
                 1
@@ -8090,7 +8119,7 @@ export default {
         },
         "EntityQuantity": {
             "id": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -8101,10 +8130,10 @@ export default {
         },
         "ShopItemQuantity": {
             "type": [
-                487
+                488
             ],
             "id": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -8116,7 +8145,7 @@ export default {
         "ShopProductItemType": {},
         "ShopProduct": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -8128,13 +8157,13 @@ export default {
                 1
             ],
             "categoryId": [
-                545
+                546
             ],
             "price": [
                 17
             ],
             "configuration": [
-                484
+                485
             ],
             "metadata": [
                 23
@@ -8149,16 +8178,16 @@ export default {
                 11
             ],
             "shopId": [
-                545
+                546
             ],
             "currency": [
-                407
+                408
             ],
             "items": [
-                486
+                487
             ],
             "currencyPrices": [
-                485
+                486
             ],
             "__typename": [
                 1
@@ -8166,10 +8195,10 @@ export default {
         },
         "ShopProducts": {
             "edges": [
-                490
+                491
             ],
             "nodes": [
-                488
+                489
             ],
             "pageInfo": [
                 8
@@ -8186,7 +8215,7 @@ export default {
                 1
             ],
             "node": [
-                488
+                489
             ],
             "__typename": [
                 1
@@ -8194,7 +8223,7 @@ export default {
         },
         "Shop": {
             "id": [
-                545
+                546
             ],
             "externalId": [
                 1
@@ -8212,7 +8241,7 @@ export default {
                 11
             ],
             "organizationId": [
-                545
+                546
             ],
             "metadata": [
                 23
@@ -8223,10 +8252,10 @@ export default {
         },
         "Shops": {
             "edges": [
-                493
+                494
             ],
             "nodes": [
-                491
+                492
             ],
             "pageInfo": [
                 8
@@ -8243,7 +8272,7 @@ export default {
                 1
             ],
             "node": [
-                491
+                492
             ],
             "__typename": [
                 1
@@ -8251,10 +8280,10 @@ export default {
         },
         "ShopProductItem": {
             "id": [
-                545
+                546
             ],
             "currencyId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -8263,13 +8292,13 @@ export default {
                 11
             ],
             "type": [
-                487
+                488
             ],
             "shopItemId": [
-                545
+                546
             ],
             "itemId": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -8280,10 +8309,10 @@ export default {
         },
         "ShopProductItems": {
             "edges": [
-                496
+                497
             ],
             "nodes": [
-                494
+                495
             ],
             "pageInfo": [
                 8
@@ -8300,7 +8329,7 @@ export default {
                 1
             ],
             "node": [
-                494
+                495
             ],
             "__typename": [
                 1
@@ -8308,7 +8337,7 @@ export default {
         },
         "SkillRatingConfiguration": {
             "updateLeaderboardId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -8316,7 +8345,7 @@ export default {
         },
         "OrganizationSkillRatingsRegisterMatchPlayer": {
             "id": [
-                545
+                546
             ],
             "newValue": [
                 17
@@ -8333,7 +8362,7 @@ export default {
         },
         "OrganizationSkillRating": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -8342,13 +8371,13 @@ export default {
                 1
             ],
             "type": [
-                500
+                501
             ],
             "configuration": [
-                497
+                498
             ],
             "organizationId": [
-                545
+                546
             ],
             "createdAt": [
                 11
@@ -8363,7 +8392,7 @@ export default {
         "SkillRatingType": {},
         "LimitOverride": {
             "limit": [
-                502
+                503
             ],
             "value": [
                 17
@@ -8375,7 +8404,7 @@ export default {
         "OrganizationLimitsType": {},
         "SubscriptionItem": {
             "id": [
-                545
+                546
             ],
             "name": [
                 1
@@ -8384,7 +8413,7 @@ export default {
                 1
             ],
             "limitsOverride": [
-                501
+                502
             ],
             "maxCount": [
                 17
@@ -8398,10 +8427,10 @@ export default {
         },
         "OrganizationSubscriptionItem": {
             "organizationId": [
-                545
+                546
             ],
             "subscriptionItemId": [
-                545
+                546
             ],
             "count": [
                 17
@@ -8416,7 +8445,7 @@ export default {
                 11
             ],
             "subscriptionItem": [
-                503
+                504
             ],
             "__typename": [
                 1
@@ -8438,7 +8467,7 @@ export default {
         },
         "MappingConfigurationInput": {
             "mappings": [
-                505
+                506
             ],
             "__typename": [
                 1
@@ -8460,10 +8489,10 @@ export default {
                 1
             ],
             "headers": [
-                507
+                508
             ],
             "mappingConfiguration": [
-                506
+                507
             ],
             "__typename": [
                 1
@@ -8539,7 +8568,7 @@ export default {
         },
         "MatchConfigurationInput": {
             "variables": [
-                512
+                513
             ],
             "scoreFormula": [
                 1
@@ -8556,7 +8585,7 @@ export default {
                 17
             ],
             "matchConfiguration": [
-                513
+                514
             ],
             "__typename": [
                 1
@@ -8575,7 +8604,7 @@ export default {
         },
         "RoundConfigurationInput": {
             "game": [
-                514
+                515
             ],
             "order": [
                 17
@@ -8589,7 +8618,7 @@ export default {
         },
         "GroupConfigurationInput": {
             "rounds": [
-                516
+                517
             ],
             "name": [
                 1
@@ -8628,7 +8657,7 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "conditionType": [
                 33
@@ -8656,10 +8685,10 @@ export default {
                 1
             ],
             "numericCondition": [
-                519
+                520
             ],
             "stringCondition": [
-                521
+                522
             ],
             "propertyCondition": [
                 40
@@ -8673,7 +8702,7 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "property": [
                 1
@@ -8687,10 +8716,10 @@ export default {
                 36
             ],
             "propertySourceId": [
-                545
+                546
             ],
             "condition": [
-                522
+                523
             ],
             "errorMessage": [
                 1
@@ -8707,10 +8736,10 @@ export default {
                 1
             ],
             "stringCondition": [
-                521
+                522
             ],
             "numericCondition": [
-                520
+                521
             ],
             "propertyCondition": [
                 40
@@ -8724,10 +8753,10 @@ export default {
         },
         "RegistrationConditionsInput": {
             "teamConditions": [
-                525
+                526
             ],
             "memberConditions": [
-                524
+                525
             ],
             "__typename": [
                 1
@@ -8750,10 +8779,10 @@ export default {
                 46
             ],
             "registrationConditions": [
-                526
+                527
             ],
             "customFields": [
-                510
+                511
             ],
             "__typename": [
                 1
@@ -8788,7 +8817,7 @@ export default {
                 4
             ],
             "emailField": [
-                523
+                524
             ],
             "__typename": [
                 1
@@ -8804,7 +8833,7 @@ export default {
         },
         "PlatformCdnFileConfigsInput": {
             "pageConfig": [
-                529
+                530
             ],
             "__typename": [
                 1
@@ -8846,7 +8875,7 @@ export default {
                 1
             ],
             "position": [
-                532
+                533
             ],
             "__typename": [
                 1
@@ -8880,7 +8909,7 @@ export default {
                 81
             ],
             "changeScope": [
-                395
+                396
             ],
             "__typename": [
                 1
@@ -8888,19 +8917,19 @@ export default {
         },
         "EventConfigurationInput": {
             "customFields": [
-                510
+                511
             ],
             "groupConfiguration": [
-                531
+                532
             ],
             "maxTicketsPerReservation": [
                 17
             ],
             "reservationStatusAfterPayment": [
-                397
+                398
             ],
             "reservationStatusAfterRegistration": [
-                398
+                399
             ],
             "sessionDuration": [
                 17
@@ -8909,16 +8938,16 @@ export default {
                 4
             ],
             "seatAssignmentMode": [
-                399
+                400
             ],
             "allowForMoreTicketsThanGroupMembers": [
                 4
             ],
             "waitlist": [
-                534
+                535
             ],
             "selfService": [
-                535
+                536
             ],
             "__typename": [
                 1
@@ -8926,7 +8955,7 @@ export default {
         },
         "EventTicketConfigurationConfigurationInput": {
             "customFields": [
-                510
+                511
             ],
             "__typename": [
                 1
@@ -8972,7 +9001,7 @@ export default {
         },
         "EntityQuantityInput": {
             "id": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -8983,10 +9012,10 @@ export default {
         },
         "ShopItemQuantityInput": {
             "type": [
-                487
+                488
             ],
             "id": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -8997,7 +9026,7 @@ export default {
         },
         "SkillRatingConfigurationInput": {
             "updateLeaderboardId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -9012,7 +9041,7 @@ export default {
                 179,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9021,7 +9050,7 @@ export default {
                 181,
                 {
                     "input": [
-                        547,
+                        548,
                         "LeaderboardGetPlayerRankingInput!"
                     ]
                 }
@@ -9039,7 +9068,7 @@ export default {
                 184,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9048,7 +9077,7 @@ export default {
                 187,
                 {
                     "leaderboardId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9057,7 +9086,7 @@ export default {
                 188,
                 {
                     "leaderboardId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9070,7 +9099,7 @@ export default {
                 187,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9079,7 +9108,7 @@ export default {
                 192,
                 {
                     "seasonId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9092,7 +9121,7 @@ export default {
                 190,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9101,7 +9130,7 @@ export default {
                 182,
                 {
                     "leaderboardSeasonBucketId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9114,10 +9143,10 @@ export default {
                 222,
                 {
                     "leaderboardId": [
-                        545
+                        546
                     ],
                     "tournamentId": [
-                        545
+                        546
                     ],
                     "page": [
                         58
@@ -9128,7 +9157,7 @@ export default {
                 69,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9146,7 +9175,7 @@ export default {
                 66,
                 {
                     "limits": [
-                        502,
+                        503,
                         "[OrganizationLimitsType!]"
                     ]
                 }
@@ -9158,7 +9187,7 @@ export default {
                 9,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9185,13 +9214,13 @@ export default {
                 }
             ],
             "identityProviders": [
-                548
+                549
             ],
             "identityProvider": [
                 239,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9218,7 +9247,7 @@ export default {
                 228,
                 {
                     "appId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9227,7 +9256,7 @@ export default {
                 228,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9236,13 +9265,13 @@ export default {
                 52
             ],
             "webhooks": [
-                245
+                246
             ],
             "webhook": [
-                245,
+                246,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9260,7 +9289,7 @@ export default {
                 226,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9278,7 +9307,7 @@ export default {
                 86,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9305,7 +9334,7 @@ export default {
                 73,
                 {
                     "ids": [
-                        545,
+                        546,
                         "[ID!]"
                     ],
                     "page": [
@@ -9313,7 +9342,7 @@ export default {
                         "PageInfo!"
                     ],
                     "identityProviders": [
-                        545,
+                        546,
                         "[ID!]"
                     ],
                     "identityProviderProperties": [
@@ -9321,7 +9350,7 @@ export default {
                         "[String!]"
                     ],
                     "query": [
-                        550
+                        551
                     ]
                 }
             ],
@@ -9329,10 +9358,10 @@ export default {
                 72,
                 {
                     "id": [
-                        545
+                        546
                     ],
                     "ownerId": [
-                        545
+                        546
                     ],
                     "customId": [
                         1
@@ -9340,27 +9369,27 @@ export default {
                 }
             ],
             "playerSkillRatings": [
-                246,
+                247,
                 {
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "skillRatingIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "playerMatchesHistory": [
-                253,
+                254,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -9369,16 +9398,16 @@ export default {
                 57,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournaments": [
-                266,
+                267,
                 {
                     "query": [
-                        551,
+                        552,
                         "TournamentsQuery!"
                     ],
                     "page": [
@@ -9388,58 +9417,58 @@ export default {
                 }
             ],
             "tournamentSteps": [
-                264,
+                265,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournamentStep": [
-                264,
+                265,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournamentStepGeneratedShape": [
-                277,
+                278,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "match": [
-                251,
+                252,
                 {
                     "matchId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournamentTeam": [
-                260,
+                261,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "memberStatus": [
-                        257
+                        258
                     ]
                 }
             ],
             "tournamentTeams": [
-                261,
+                262,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9447,7 +9476,7 @@ export default {
                         "PageInfo!"
                     ],
                     "memberStatus": [
-                        257
+                        258
                     ],
                     "status": [
                         59
@@ -9456,32 +9485,32 @@ export default {
                         1
                     ],
                     "propertiesFilter": [
-                        511,
+                        512,
                         "[PropertyValueInput!]"
                     ],
                     "playerPropertiesFilter": [
-                        511,
+                        512,
                         "[PropertyValueInput!]"
                     ],
                     "playerIdentityProviderPropertiesFilter": [
-                        556,
+                        557,
                         "[IdentityProviderPropertyInput!]"
                     ],
                     "playerProfileIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "tournamentPlayers": [
-                258,
+                259,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "status": [
@@ -9491,34 +9520,34 @@ export default {
                         1
                     ],
                     "playerPropertiesFilter": [
-                        511,
+                        512,
                         "[PropertyValueInput!]"
                     ],
                     "orderByProperty": [
-                        557
+                        558
                     ]
                 }
             ],
             "tournamentTeamInvites": [
-                258,
+                259,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "tournamentId": [
-                        545
+                        546
                     ],
                     "status": [
-                        257
+                        258
                     ]
                 }
             ],
             "tournamentStepGroupRoundGameMatchScoresGetForStep": [
-                282,
+                283,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9528,23 +9557,23 @@ export default {
                 }
             ],
             "tournamentAdmins": [
-                284,
+                285,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "openPoolMatches": [
-                355,
+                356,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "filter": [
-                        558
+                        559
                     ],
                     "page": [
                         58
@@ -9552,48 +9581,48 @@ export default {
                 }
             ],
             "openPoolStandings": [
-                357,
+                358,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "groupId": [
-                        545
+                        546
                     ]
                 }
             ],
             "stepRuleSet": [
-                303,
+                304,
                 {
                     "tournamentStepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "presetScripts": [
-                306
+                307
             ],
             "presetScript": [
-                306,
+                307,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "builtinPresets": [
-                307,
+                308,
                 {
                     "category": [
-                        308
+                        309
                     ]
                 }
             ],
             "builtinPreset": [
-                307,
+                308,
                 {
                     "id": [
                         1,
@@ -9602,37 +9631,37 @@ export default {
                 }
             ],
             "validateScript": [
-                316,
+                317,
                 {
                     "input": [
-                        559,
+                        560,
                         "ValidateScriptInput!"
                     ]
                 }
             ],
             "simulateScript": [
-                319,
+                320,
                 {
                     "input": [
-                        560,
+                        561,
                         "SimulateScriptInput!"
                     ]
                 }
             ],
             "stepRuleSetValidationJob": [
-                342,
+                343,
                 {
                     "jobId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "stepRuleSetValidationJobs": [
-                348,
+                349,
                 {
                     "stepRuleSetId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9642,10 +9671,10 @@ export default {
                 }
             ],
             "stepRuleSetValidationEvents": [
-                350,
+                351,
                 {
                     "jobId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9653,7 +9682,7 @@ export default {
                         "PageInfo!"
                     ],
                     "kindFilter": [
-                        345,
+                        346,
                         "[ValidationEventKind!]"
                     ]
                 }
@@ -9665,10 +9694,10 @@ export default {
                         152
                     ],
                     "platformId": [
-                        545
+                        546
                     ],
                     "templateId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -9676,25 +9705,25 @@ export default {
                 151,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platforms": [
-                470
+                471
             ],
             "platform": [
-                470,
+                471,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformFindFromDomain": [
-                470,
+                471,
                 {
                     "domain": [
                         1,
@@ -9712,143 +9741,143 @@ export default {
                 }
             ],
             "platformCustomDomains": [
-                466,
+                467,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformTemplatesPublic": [
-                471
+                472
             ],
             "platformTemplates": [
-                471
+                472
             ],
             "platformTemplate": [
-                471,
+                472,
                 {
                     "platformTemplateId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "subscriptionItems": [
-                503
-            ],
-            "organizationCurrentSubscriptionItems": [
                 504
             ],
+            "organizationCurrentSubscriptionItems": [
+                505
+            ],
             "journalEntries": [
-                440,
+                441,
                 {
                     "page": [
                         58
                     ],
                     "filters": [
-                        566
+                        567
                     ]
                 }
             ],
             "journalEntry": [
-                437,
+                438,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "organizationSkillRatings": [
-                499
+                500
             ],
             "organizationSkillRating": [
-                499,
+                500,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "event": [
-                402,
+                403,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "events": [
-                403,
+                404,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "query": [
-                        567
+                        568
                     ],
                     "eventIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "eventTicketConfiguration": [
-                406,
+                407,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventTicketConfigurations": [
-                406,
+                407,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventReservationsMyReservations": [
-                385,
+                386,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "status": [
-                        383
+                        384
                     ],
                     "groupStatus": [
-                        368
+                        369
                     ],
                     "eventIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "eventReservation": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventSeats": [
-                391,
+                392,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9856,19 +9885,19 @@ export default {
                         "PageInfo!"
                     ],
                     "eventVenueId": [
-                        545
+                        546
                     ],
                     "reservationIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "eventReservations": [
-                385,
+                386,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9876,13 +9905,13 @@ export default {
                         "PageInfo!"
                     ],
                     "query": [
-                        571,
+                        572,
                         "EventReservationsQueryInput!"
                     ]
                 }
             ],
             "eventVenues": [
-                417,
+                418,
                 {
                     "page": [
                         58,
@@ -9891,19 +9920,19 @@ export default {
                 }
             ],
             "eventVenue": [
-                416,
+                417,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventVenueSeats": [
-                377,
+                378,
                 {
                     "venueId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9911,15 +9940,15 @@ export default {
                         "PageInfo!"
                     ],
                     "seatTypeId": [
-                        545
+                        546
                     ]
                 }
             ],
             "eventVenueSeatTypes": [
-                413,
+                414,
                 {
                     "venueId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "page": [
@@ -9929,19 +9958,19 @@ export default {
                 }
             ],
             "eventSlots": [
-                406,
+                407,
                 {
                     "filter": [
-                        573,
+                        574,
                         "EventSlotsFilter!"
                     ]
                 }
             ],
             "myWaitlistEntries": [
-                419,
+                420,
                 {
                     "eventIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ],
                     "activeOnly": [
@@ -9950,17 +9979,17 @@ export default {
                 }
             ],
             "eventWaitlistEntries": [
-                422,
+                423,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "ticketConfigurationId": [
-                        545
+                        546
                     ],
                     "statuses": [
-                        420,
+                        421,
                         "[EventWaitlistEntryStatus!]"
                     ],
                     "page": [
@@ -9970,13 +9999,13 @@ export default {
                 }
             ],
             "organizationPaymentCollectionConfiguration": [
-                255
+                256
             ],
             "userGroupMembers": [
-                371,
+                372,
                 {
                     "groupIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ],
                     "page": [
@@ -9984,15 +10013,15 @@ export default {
                         "PageInfo!"
                     ],
                     "status": [
-                        366
+                        367
                     ]
                 }
             ],
             "userGroups": [
-                369,
+                370,
                 {
                     "query": [
-                        574,
+                        575,
                         "UserGroupsQueryInput!"
                     ],
                     "page": [
@@ -10002,39 +10031,28 @@ export default {
                 }
             ],
             "userGroupMyMemberships": [
-                371,
+                372,
                 {
                     "page": [
                         58,
                         "PageInfo!"
                     ],
                     "status": [
-                        366
+                        367
                     ],
                     "entityType": [
                         1
                     ],
                     "entityId": [
-                        545
+                        546
                     ]
                 }
             ],
             "presenceAnalytics": [
-                472
+                473
             ],
             "shops": [
-                492,
-                {
-                    "page": [
-                        58
-                    ],
-                    "filter": [
-                        575
-                    ]
-                }
-            ],
-            "shopCategories": [
-                482,
+                493,
                 {
                     "page": [
                         58
@@ -10044,8 +10062,8 @@ export default {
                     ]
                 }
             ],
-            "playerShopProductPurshases": [
-                479,
+            "shopCategories": [
+                483,
                 {
                     "page": [
                         58
@@ -10055,13 +10073,9 @@ export default {
                     ]
                 }
             ],
-            "shopProducts": [
-                489,
+            "playerShopProductPurshases": [
+                480,
                 {
-                    "shopId": [
-                        545,
-                        "ID!"
-                    ],
                     "page": [
                         58
                     ],
@@ -10070,21 +10084,13 @@ export default {
                     ]
                 }
             ],
-            "shopProductItems": [
-                495,
+            "shopProducts": [
+                490,
                 {
-                    "shopProductId": [
-                        545,
+                    "shopId": [
+                        546,
                         "ID!"
                     ],
-                    "page": [
-                        58
-                    ]
-                }
-            ],
-            "items": [
-                425,
-                {
                     "page": [
                         58
                     ],
@@ -10093,8 +10099,20 @@ export default {
                     ]
                 }
             ],
-            "playerItems": [
-                428,
+            "shopProductItems": [
+                496,
+                {
+                    "shopProductId": [
+                        546,
+                        "ID!"
+                    ],
+                    "page": [
+                        58
+                    ]
+                }
+            ],
+            "items": [
+                426,
                 {
                     "page": [
                         58
@@ -10104,8 +10122,8 @@ export default {
                     ]
                 }
             ],
-            "itemCategories": [
-                431,
+            "playerItems": [
+                429,
                 {
                     "page": [
                         58
@@ -10115,8 +10133,8 @@ export default {
                     ]
                 }
             ],
-            "currencies": [
-                359,
+            "itemCategories": [
+                432,
                 {
                     "page": [
                         58
@@ -10126,14 +10144,25 @@ export default {
                     ]
                 }
             ],
-            "playerCurrencies": [
-                362,
+            "currencies": [
+                360,
                 {
                     "page": [
                         58
                     ],
                     "filter": [
                         583
+                    ]
+                }
+            ],
+            "playerCurrencies": [
+                363,
+                {
+                    "page": [
+                        58
+                    ],
+                    "filter": [
+                        584
                     ]
                 }
             ],
@@ -10144,7 +10173,7 @@ export default {
                         58
                     ],
                     "filter": [
-                        584
+                        585
                     ]
                 }
             ],
@@ -10152,7 +10181,7 @@ export default {
                 164,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -10169,114 +10198,114 @@ export default {
                 160,
                 {
                     "marketplaceAppId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "moduleTokensForPlatform": [
-                451,
+                452,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "extensionToken": [
-                452,
+                453,
                 {
                     "installationId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformModuleConfigs": [
-                450,
+                451,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "entityMetafields": [
-                453,
+                454,
                 {
                     "entityType": [
                         1,
                         "String!"
                     ],
                     "entityId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "filter": [
-                        585
+                        586
                     ]
                 }
             ],
             "allowedObjectTypes": [
-                459
+                460
             ],
             "objectMetadata": [
-                456,
+                457,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ],
                     "objectId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "objectMetadataBatch": [
-                460,
+                461,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ],
                     "objectIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
             ],
             "customFieldDefinitions": [
-                462,
+                463,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ]
                 }
             ],
             "customFieldValues": [
-                464,
+                465,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ],
                     "objectId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "customFieldValuesBatch": [
-                465,
+                466,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ],
                     "objectIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
@@ -10318,7 +10347,7 @@ export default {
                 82,
                 {
                     "input": [
-                        586,
+                        587,
                         "AppFunctionCallInput!"
                     ]
                 }
@@ -10330,22 +10359,22 @@ export default {
                 4,
                 {
                     "checks": [
-                        587,
+                        588,
                         "[PermissionCheckInput!]!"
                     ]
                 }
             ],
             "registrationSeries": [
-                268,
+                269,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "registrationSeriesList": [
-                270,
+                271,
                 {
                     "page": [
                         58,
@@ -10354,35 +10383,35 @@ export default {
                 }
             ],
             "myActiveRegistrations": [
-                272,
+                273,
                 {
                     "seriesId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "registrationSeriesPlayerEntries": [
-                272,
+                273,
                 {
                     "seriesId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "organizationModeration": [
-                454
+                455
             ],
             "moderationCheck": [
-                455,
+                456,
                 {
                     "inputs": [
-                        588,
+                        589,
                         "[ModerationCheckInput!]!"
                     ]
                 }
@@ -10393,13 +10422,13 @@ export default {
         },
         "LeaderboardGetPlayerRankingInput": {
             "leaderboardId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "seasonId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10410,7 +10439,7 @@ export default {
                 239
             ],
             "on_PublicOrganizationIdentityProviderV2": [
-                549
+                550
             ],
             "__typename": [
                 1
@@ -10430,13 +10459,13 @@ export default {
                 1
             ],
             "id": [
-                545
+                546
             ],
             "name": [
                 1
             ],
             "organizationId": [
-                545
+                546
             ],
             "redirectUrl": [
                 1
@@ -10455,19 +10484,19 @@ export default {
         },
         "TournamentsQuery": {
             "orderBy": [
-                552
-            ],
-            "orderDirection": [
                 553
             ],
-            "status": [
+            "orderDirection": [
                 554
+            ],
+            "status": [
+                555
             ],
             "showNotVisible": [
                 4
             ],
             "filterByPlayers": [
-                555
+                556
             ],
             "__typename": [
                 1
@@ -10478,13 +10507,13 @@ export default {
         "TournamentsQueryStatus": {},
         "TournamentsQueryPlayerIdWithTeamStatus": {
             "playerId": [
-                545
+                546
             ],
             "teamStatus": [
                 59
             ],
             "memberStatus": [
-                257
+                258
             ],
             "__typename": [
                 1
@@ -10492,7 +10521,7 @@ export default {
         },
         "IdentityProviderPropertyInput": {
             "identityProviderId": [
-                545
+                546
             ],
             "property": [
                 1
@@ -10509,7 +10538,7 @@ export default {
                 1
             ],
             "order": [
-                553
+                554
             ],
             "__typename": [
                 1
@@ -10517,13 +10546,13 @@ export default {
         },
         "OpenPoolMatchesFilter": {
             "statuses": [
-                252
+                253
             ],
             "teamId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10534,7 +10563,7 @@ export default {
                 1
             ],
             "context": [
-                321
+                322
             ],
             "__typename": [
                 1
@@ -10545,13 +10574,13 @@ export default {
                 1
             ],
             "context": [
-                321
+                322
             ],
             "overrides": [
-                561
+                562
             ],
             "stepId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10565,10 +10594,10 @@ export default {
                 81
             ],
             "teams": [
-                562
+                563
             ],
             "presetParameters": [
-                564
+                565
             ],
             "__typename": [
                 1
@@ -10582,10 +10611,10 @@ export default {
                 1
             ],
             "metadata": [
-                563
+                564
             ],
             "customFields": [
-                563
+                564
             ],
             "rank": [
                 81
@@ -10613,7 +10642,7 @@ export default {
                 1
             ],
             "type": [
-                565
+                566
             ],
             "stringValue": [
                 1
@@ -10631,7 +10660,7 @@ export default {
         "SimulationPresetParameterValueType": {},
         "JournalFiltersInput": {
             "categories": [
-                438
+                439
             ],
             "types": [
                 1
@@ -10640,28 +10669,28 @@ export default {
                 1
             ],
             "actorType": [
-                435
+                436
             ],
             "actorId": [
-                545
+                546
             ],
             "primaryResourceType": [
                 1
             ],
             "primaryResourceId": [
-                545
+                546
             ],
             "severity": [
-                439
+                440
             ],
             "rootOnly": [
                 4
             ],
             "parentEntryId": [
-                545
+                546
             ],
             "correlationId": [
-                545
+                546
             ],
             "createdAfter": [
                 11
@@ -10678,22 +10707,22 @@ export default {
         },
         "EventsQuery": {
             "orderBy": [
-                568
+                569
             ],
             "orderDirection": [
-                553
+                554
             ],
             "status": [
-                569
+                570
             ],
             "showNotVisible": [
                 4
             ],
             "filterByPlayers": [
-                570
+                571
             ],
             "venueIds": [
-                545
+                546
             ],
             "from": [
                 11
@@ -10702,10 +10731,10 @@ export default {
                 11
             ],
             "tournamentId": [
-                545
+                546
             ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10715,13 +10744,13 @@ export default {
         "EventsQueryStatus": {},
         "EventsQueryPlayerIdWithTeamStatusInput": {
             "playerId": [
-                545
+                546
             ],
             "reservationStatus": [
-                383
+                384
             ],
             "memberStatus": [
-                366
+                367
             ],
             "__typename": [
                 1
@@ -10729,28 +10758,28 @@ export default {
         },
         "EventReservationsQueryInput": {
             "filterByRegistrationStatus": [
-                383
+                384
             ],
             "retrieveOnlyGroupMembersWithStatus": [
-                366
+                367
             ],
             "filterByPlayerUsernameQuery": [
                 1
             ],
             "filterByReservationProperties": [
-                511
+                512
             ],
             "filterByPlayerProperties": [
-                511
+                512
             ],
             "filterByPlayerIdentityProviderProperties": [
-                556
+                557
             ],
             "filterByPlayers": [
-                572
+                573
             ],
             "filterByGroupStatus": [
-                368
+                369
             ],
             "__typename": [
                 1
@@ -10758,10 +10787,10 @@ export default {
         },
         "EventReservationsQueryPlayerIdWithGroupStatusInput": {
             "playerId": [
-                545
+                546
             ],
             "memberStatus": [
-                366
+                367
             ],
             "__typename": [
                 1
@@ -10769,10 +10798,10 @@ export default {
         },
         "EventSlotsFilter": {
             "eventIds": [
-                545
+                546
             ],
             "venueIds": [
-                545
+                546
             ],
             "from": [
                 11
@@ -10789,7 +10818,7 @@ export default {
         },
         "UserGroupsQueryInput": {
             "ids": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10797,7 +10826,7 @@ export default {
         },
         "ShopsFilterInput": {
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
@@ -10808,13 +10837,13 @@ export default {
         },
         "ShopCategoriesFilterInput": {
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
             ],
             "shopIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10822,16 +10851,16 @@ export default {
         },
         "PlayerShopProductPurshasesFilterInput": {
             "shopProductIds": [
-                545
+                546
             ],
             "playerProfileIds": [
-                545
+                546
             ],
             "shopIds": [
-                545
+                546
             ],
             "ids": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10839,10 +10868,10 @@ export default {
         },
         "ShopProductsFilterInput": {
             "categoryIds": [
-                545
+                546
             ],
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
@@ -10853,10 +10882,10 @@ export default {
         },
         "ItemsFilterInput": {
             "categoryIds": [
-                545
+                546
             ],
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
@@ -10867,10 +10896,10 @@ export default {
         },
         "PlayerItemsFilterInput": {
             "itemIds": [
-                545
+                546
             ],
             "playerProfileIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10878,7 +10907,7 @@ export default {
         },
         "ItemCategoriesFilterInput": {
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
@@ -10889,7 +10918,7 @@ export default {
         },
         "CurrenciesFilterInput": {
             "ids": [
-                545
+                546
             ],
             "externalIds": [
                 1
@@ -10900,10 +10929,10 @@ export default {
         },
         "PlayerCurrenciesFilterInput": {
             "currencyIds": [
-                545
+                546
             ],
             "playerProfileIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10934,7 +10963,7 @@ export default {
                 1
             ],
             "appId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -10984,7 +11013,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -10993,11 +11022,11 @@ export default {
                 1,
                 {
                     "identityProviderId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "accountId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -11005,11 +11034,11 @@ export default {
                 71,
                 {
                     "identityProviderId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "accountId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -11017,7 +11046,7 @@ export default {
                 71,
                 {
                     "identityProviderId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "token": [
@@ -11030,7 +11059,7 @@ export default {
                 77,
                 {
                     "identityProviderId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11039,11 +11068,11 @@ export default {
                 4,
                 {
                     "identityProviderId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "accountId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -11051,11 +11080,11 @@ export default {
                 179,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        590,
+                        591,
                         "CreateConfigurationInput!"
                     ]
                 }
@@ -11064,7 +11093,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11073,7 +11102,7 @@ export default {
                 181,
                 {
                     "input": [
-                        591,
+                        592,
                         "LeaderboardRegisterPlayerScoreInput!"
                     ]
                 }
@@ -11082,7 +11111,7 @@ export default {
                 184,
                 {
                     "input": [
-                        593,
+                        595,
                         "CreateLeaderboardInput!"
                     ]
                 }
@@ -11091,20 +11120,20 @@ export default {
                 184,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        594,
+                        596,
                         "UpdateLeaderboardInput!"
                     ]
                 }
             ],
             "deleteLeaderboard": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11113,11 +11142,11 @@ export default {
                 187,
                 {
                     "leaderboardId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        596,
+                        598,
                         "CreateLeaderboardSeasonInput!"
                     ]
                 }
@@ -11126,20 +11155,20 @@ export default {
                 187,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        597,
+                        599,
                         "UpdateLeaderboardSeasonInput!"
                     ]
                 }
             ],
             "deleteLeaderboardSeason": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11148,11 +11177,11 @@ export default {
                 190,
                 {
                     "seasonId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        598,
+                        600,
                         "CreateLeaderboardSeasonBucketInput!"
                     ]
                 }
@@ -11161,20 +11190,20 @@ export default {
                 190,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        599,
+                        601,
                         "UpdateLeaderboardSeasonBucketInput!"
                     ]
                 }
             ],
             "deleteLeaderboardSeasonBucket": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11183,7 +11212,7 @@ export default {
                 221,
                 {
                     "input": [
-                        600,
+                        602,
                         "CreateLeaderboardFeedInput!"
                     ]
                 }
@@ -11192,11 +11221,11 @@ export default {
                 221,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        601,
+                        603,
                         "UpdateLeaderboardFeedInput!"
                     ]
                 }
@@ -11205,7 +11234,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11214,7 +11243,7 @@ export default {
                 224,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11223,7 +11252,7 @@ export default {
                 69,
                 {
                     "organization": [
-                        602,
+                        604,
                         "UpdateOrganizationInput!"
                     ]
                 }
@@ -11232,7 +11261,7 @@ export default {
                 69,
                 {
                     "organization": [
-                        604,
+                        606,
                         "CreateOrganizationInput!"
                     ]
                 }
@@ -11241,7 +11270,7 @@ export default {
                 9,
                 {
                     "input": [
-                        605,
+                        607,
                         "CreateOrganizationGroupInput!"
                     ]
                 }
@@ -11250,11 +11279,11 @@ export default {
                 9,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        605,
+                        607,
                         "CreateOrganizationGroupInput!"
                     ]
                 }
@@ -11263,7 +11292,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11272,7 +11301,7 @@ export default {
                 54,
                 {
                     "input": [
-                        606,
+                        608,
                         "SetOrganizationMembershipInput!"
                     ]
                 }
@@ -11281,7 +11310,7 @@ export default {
                 4,
                 {
                     "input": [
-                        607,
+                        609,
                         "DeleteOrganizationMembershipInput!"
                     ]
                 }
@@ -11290,7 +11319,7 @@ export default {
                 239,
                 {
                     "input": [
-                        608,
+                        610,
                         "CreateOrganizationIdentityProvider!"
                     ]
                 }
@@ -11299,11 +11328,11 @@ export default {
                 239,
                 {
                     "providerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        611,
+                        613,
                         "UpdateOrganizationIdentityProvider!"
                     ]
                 }
@@ -11312,7 +11341,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11321,7 +11350,7 @@ export default {
                 232,
                 {
                     "input": [
-                        612,
+                        614,
                         "CreateOrganizationAppInput!"
                     ]
                 }
@@ -11343,7 +11372,7 @@ export default {
                         "String!"
                     ],
                     "input": [
-                        613,
+                        615,
                         "UpdateOrganizationAppInput!"
                     ]
                 }
@@ -11365,7 +11394,7 @@ export default {
                         "String!"
                     ],
                     "manifest": [
-                        614,
+                        616,
                         "AppManifestInput!"
                     ]
                 }
@@ -11374,7 +11403,7 @@ export default {
                 235,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11383,51 +11412,51 @@ export default {
                 228,
                 {
                     "appId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        634,
+                        636,
                         "CreateAppReleaseInput!"
                     ]
                 }
             ],
             "createWebhook": [
-                245,
+                246,
                 {
                     "input": [
-                        635,
+                        637,
                         "CreateWebhookInput!"
                     ]
                 }
             ],
             "updateWebhook": [
-                245,
+                246,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        636,
+                        638,
                         "UpdateWebhookInput!"
                     ]
                 }
             ],
             "deleteWebhook": [
-                245,
+                246,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "regenerateWebhookSecret": [
-                245,
+                246,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11436,7 +11465,7 @@ export default {
                 236,
                 {
                     "input": [
-                        637,
+                        639,
                         "SetOrganizationAttachedAppInput!"
                     ]
                 }
@@ -11445,7 +11474,7 @@ export default {
                 4,
                 {
                     "input": [
-                        638,
+                        640,
                         "DeleteOrganizationAttachedAppInput!"
                     ]
                 }
@@ -11454,10 +11483,10 @@ export default {
                 4,
                 {
                     "fromTemplate": [
-                        639
+                        641
                     ],
                     "fromCustom": [
-                        640
+                        642
                     ]
                 }
             ],
@@ -11465,7 +11494,7 @@ export default {
                 50,
                 {
                     "input": [
-                        528,
+                        529,
                         "EmailConfigurationInput!"
                     ]
                 }
@@ -11474,7 +11503,7 @@ export default {
                 86,
                 {
                     "input": [
-                        641,
+                        643,
                         "EmailTemplateCreateInput!"
                     ]
                 }
@@ -11483,11 +11512,11 @@ export default {
                 86,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        642,
+                        644,
                         "EmailTemplateUpdateInput!"
                     ]
                 }
@@ -11496,7 +11525,7 @@ export default {
                 86,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11505,7 +11534,7 @@ export default {
                 72,
                 {
                     "input": [
-                        643,
+                        645,
                         "CreatePlayerInput!"
                     ]
                 }
@@ -11514,11 +11543,11 @@ export default {
                 72,
                 {
                     "input": [
-                        645,
+                        647,
                         "UpdatePlayerInput!"
                     ],
                     "id": [
-                        545
+                        546
                     ],
                     "customId": [
                         1
@@ -11529,7 +11558,7 @@ export default {
                 72,
                 {
                     "input": [
-                        646,
+                        648,
                         "UpdateMePlayerInput!"
                     ]
                 }
@@ -11538,10 +11567,10 @@ export default {
                 4,
                 {
                     "id": [
-                        545
+                        546
                     ],
                     "customId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -11549,7 +11578,7 @@ export default {
                 57,
                 {
                     "input": [
-                        647,
+                        649,
                         "CreateTournamentInput!"
                     ]
                 }
@@ -11558,11 +11587,11 @@ export default {
                 57,
                 {
                     "input": [
-                        650,
+                        652,
                         "UpdateTournamentInput!"
                     ],
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11571,7 +11600,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11580,39 +11609,39 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "createTournamentStep": [
-                264,
+                265,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "configuration": [
-                        518
+                        519
                     ],
                     "step": [
-                        651,
+                        653,
                         "CreateTournamentStepInput!"
                     ]
                 }
             ],
             "updateTournamentStep": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "configuration": [
-                        518
+                        519
                     ],
                     "step": [
-                        651,
+                        653,
                         "CreateTournamentStepInput!"
                     ]
                 }
@@ -11621,7 +11650,7 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11630,7 +11659,7 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamsCount": [
@@ -11639,60 +11668,60 @@ export default {
                 }
             ],
             "seedTournamentStep": [
-                264,
+                265,
                 {
                     "input": [
-                        652
+                        654
                     ],
                     "legacyInput": [
-                        654
+                        656
                     ]
                 }
             ],
             "updateSeedingOrder": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "orderedTeamIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
             ],
             "updateSeedingPins": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "pins": [
-                        653,
+                        655,
                         "[SeedingPinInput!]!"
                     ]
                 }
             ],
             "withdrawTeamFromStep": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "reseedStep": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11701,7 +11730,7 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11710,7 +11739,7 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11719,62 +11748,62 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "updateMatchScores": [
-                251,
+                252,
                 {
                     "matchId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        660,
+                        662,
                         "[UpdateMatchScoreInput!]!"
                     ]
                 }
             ],
             "registerCustomTournamentTeams": [
-                260,
+                261,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        662,
+                        664,
                         "RegisterCustomTeamsInput!"
                     ]
                 }
             ],
             "registerTournamentTeam": [
-                260,
+                261,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        665,
+                        667,
                         "RegisterTournamentTeamInput!"
                     ]
                 }
             ],
             "updateTournamentTeam": [
-                260,
+                261,
                 {
                     "input": [
-                        666,
+                        668,
                         "UpdateTournamentTeamInput!"
                     ],
                     "tournamentId": [
-                        545
+                        546
                     ],
                     "teamId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -11782,7 +11811,7 @@ export default {
                 4,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11791,16 +11820,16 @@ export default {
                 4,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "confirmTournamentTeam": [
-                260,
+                261,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "confirm": [
@@ -11810,10 +11839,10 @@ export default {
                 }
             ],
             "confirmTournamentAttendance": [
-                260,
+                261,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "attendance": [
@@ -11823,10 +11852,10 @@ export default {
                 }
             ],
             "updateTournamentTeamStatus": [
-                260,
+                261,
                 {
                     "tournamentTeamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "status": [
@@ -11839,11 +11868,11 @@ export default {
                 4,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -11852,7 +11881,7 @@ export default {
                 4,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "accept": [
@@ -11865,20 +11894,20 @@ export default {
                 4,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournamentAdminUpsert": [
-                284,
+                285,
                 {
                     "input": [
-                        667,
+                        669,
                         "TournamentAdminUpsertInput!"
                     ]
                 }
@@ -11887,45 +11916,45 @@ export default {
                 4,
                 {
                     "input": [
-                        668,
+                        670,
                         "TournamentAdminDeleteInput!"
                     ]
                 }
             ],
             "openPoolCreateMatch": [
-                354,
+                355,
                 {
                     "input": [
-                        669,
+                        671,
                         "OpenPoolCreateMatchInput!"
                     ]
                 }
             ],
             "openPoolAddTeams": [
-                357,
+                358,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ],
                     "groupId": [
-                        545
+                        546
                     ]
                 }
             ],
             "openPoolCorrectMatch": [
-                354,
+                355,
                 {
                     "matchId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        660,
+                        662,
                         "[UpdateMatchScoreInput!]!"
                     ]
                 }
@@ -11934,7 +11963,7 @@ export default {
                 4,
                 {
                     "matchId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "reason": [
@@ -11943,10 +11972,10 @@ export default {
                 }
             ],
             "openPoolClose": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "cancelPendingMatches": [
@@ -11956,61 +11985,61 @@ export default {
                 }
             ],
             "openPoolReopen": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "tournamentTeamMemberAdd": [
-                260,
+                261,
                 {
                     "input": [
-                        670,
+                        672,
                         "TournamentTeamMemberAddInput!"
                     ]
                 }
             ],
             "tournamentTeamMemberRemove": [
-                260,
+                261,
                 {
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "newManagerId": [
-                        545
+                        546
                     ]
                 }
             ],
             "createStepRuleSet": [
-                303,
+                304,
                 {
                     "tournamentStepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        671,
+                        673,
                         "CreateStepRuleSetInput!"
                     ]
                 }
             ],
             "applyPresetScript": [
-                303,
+                304,
                 {
                     "presetScriptId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "tournamentStepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "parameters": [
@@ -12019,14 +12048,14 @@ export default {
                 }
             ],
             "applyBuiltinPreset": [
-                303,
+                304,
                 {
                     "builtinPresetId": [
                         1,
                         "String!"
                     ],
                     "tournamentStepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "parameters": [
@@ -12035,7 +12064,7 @@ export default {
                 }
             ],
             "duplicateBuiltinPreset": [
-                306,
+                307,
                 {
                     "builtinPresetId": [
                         1,
@@ -12047,23 +12076,23 @@ export default {
                 }
             ],
             "createPresetScript": [
-                306,
+                307,
                 {
                     "input": [
-                        682,
+                        684,
                         "CreatePresetScriptInput!"
                     ]
                 }
             ],
             "updatePresetScript": [
-                306,
+                307,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        684,
+                        686,
                         "UpdatePresetScriptInput!"
                     ]
                 }
@@ -12072,20 +12101,20 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "setStepWinners": [
-                264,
+                265,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
@@ -12094,11 +12123,11 @@ export default {
                 57,
                 {
                     "tournamentId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
@@ -12107,11 +12136,11 @@ export default {
                 4,
                 {
                     "stepId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "teamId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "status": [
@@ -12121,19 +12150,19 @@ export default {
                 }
             ],
             "validateStepRuleSet": [
-                342,
+                343,
                 {
                     "stepRuleSetId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "cancelStepRuleSetValidation": [
-                342,
+                343,
                 {
                     "jobId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -12145,14 +12174,14 @@ export default {
                 151,
                 {
                     "input": [
-                        685,
+                        687,
                         "PlatformCdnFileCreateInput!"
                     ],
                     "platformId": [
-                        545
+                        546
                     ],
                     "templateId": [
-                        545
+                        546
                     ]
                 }
             ],
@@ -12160,7 +12189,7 @@ export default {
                 151,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -12169,7 +12198,7 @@ export default {
                 154,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "size": [
@@ -12182,7 +12211,7 @@ export default {
                 151,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -12191,64 +12220,64 @@ export default {
                 151,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        686,
+                        688,
                         "PlatformFileUpdateInput!"
                     ]
                 }
             ],
             "platformFileDelete": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformCreate": [
-                470,
+                471,
                 {
                     "input": [
-                        687,
+                        689,
                         "CreatePlatformInput!"
                     ]
                 }
             ],
             "platformUpdate": [
-                470,
+                471,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        688,
+                        690,
                         "UpdatePlatformInput!"
                     ]
                 }
             ],
             "platformDelete": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformThemeUpdate": [
-                470,
+                471,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        689,
+                        691,
                         "PlatformThemeInput!"
                     ]
                 }
@@ -12257,7 +12286,7 @@ export default {
                 147,
                 {
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "hostname": [
@@ -12276,7 +12305,7 @@ export default {
                 }
             ],
             "platformRemoveCustomDomain": [
-                595,
+                597,
                 {
                     "hostname": [
                         1,
@@ -12285,54 +12314,54 @@ export default {
                 }
             ],
             "platformTemplateCreate": [
-                471,
+                472,
                 {
                     "input": [
-                        692,
+                        694,
                         "CreatePlatformTemplateInput!"
                     ]
                 }
             ],
             "platformTemplateUpdate": [
-                471,
+                472,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        693,
+                        695,
                         "UpdatePlatformTemplateInput!"
                     ]
                 }
             ],
             "platformTemplateApply": [
-                470,
+                471,
                 {
                     "platformTemplateId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "platformId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformTemplateDelete": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "organizationSubscriptionItemsUpdate": [
-                595,
+                597,
                 {
                     "items": [
-                        694,
+                        696,
                         "[OrganizationSubscriptionItemUpdateInput!]!"
                     ],
                     "coupon": [
@@ -12344,67 +12373,67 @@ export default {
                 }
             ],
             "organizationSkillRatingsRegisterMatch": [
-                498,
+                499,
                 {
                     "organizationSkillRatingId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        695,
+                        697,
                         "OrganizationSkillRatingsRegisterMatchInput!"
                     ]
                 }
             ],
             "organizationSkillRatingCreate": [
-                499,
+                500,
                 {
                     "input": [
-                        697,
+                        699,
                         "OrganizationSkillRatingCreateInput!"
                     ]
                 }
             ],
             "organizationSkillRatingUpdate": [
-                499,
+                500,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        698,
+                        700,
                         "OrganizationSkillRatingUpdateInput!"
                     ]
                 }
             ],
             "organizationSkillRatingDelete": [
-                595,
+                597,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventCreate": [
-                400,
+                401,
                 {
                     "input": [
-                        699,
+                        701,
                         "EventCreateInput!"
                     ]
                 }
             ],
             "eventUpdate": [
-                400,
+                401,
                 {
                     "input": [
-                        700,
+                        702,
                         "EventUpdateInput!"
                     ],
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -12413,51 +12442,51 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventTicketConfigurationCreate": [
-                406,
+                407,
                 {
                     "input": [
-                        701,
+                        703,
                         "EventTicketConfigurationCreateInput!"
                     ]
                 }
             ],
             "eventTicketConfigurationUpdate": [
-                406,
+                407,
                 {
                     "ticketConfigurationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        702,
+                        704,
                         "EventTicketConfigurationUpdateInput!"
                     ]
                 }
             ],
             "eventTicketConfigurationDelete": [
-                406,
+                407,
                 {
                     "ticketConfigurationId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventReservationUpdateStatus": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "status": [
-                        383,
+                        384,
                         "EventReservationStatus!"
                     ],
                     "confirmPaymentRefundOrCancel": [
@@ -12467,15 +12496,15 @@ export default {
                         4
                     ],
                     "ticketsToReserve": [
-                        703
+                        705
                     ]
                 }
             ],
             "eventReservationConfirmPresence": [
-                382,
+                383,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "confirmed": [
@@ -12485,27 +12514,27 @@ export default {
                 }
             ],
             "eventReservationValidateAndPay": [
-                388,
+                389,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "options": [
-                        705,
+                        707,
                         "EventReservationValidateAndPayInput!"
                     ],
                     "ticketConfigurations": [
-                        707,
+                        709,
                         "[EventReservationTicketConfigurationInput!]"
                     ]
                 }
             ],
             "eventReservationCreate": [
-                382,
+                383,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "groupName": [
@@ -12514,39 +12543,39 @@ export default {
                 }
             ],
             "eventReservationUpdateTickets": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        708,
+                        710,
                         "EventReservationUpdateTicketsInput!"
                     ]
                 }
             ],
             "eventReservationStartRegistrationSession": [
-                382,
+                383,
                 {
                     "eventId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        703,
+                        705,
                         "EventReservationRegisterTicketsInput!"
                     ],
                     "replaceReservationId": [
-                        545
+                        546
                     ]
                 }
             ],
             "eventReservationCancel": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -12555,7 +12584,7 @@ export default {
                 154,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "size": [
@@ -12565,107 +12594,107 @@ export default {
                 }
             ],
             "eventVenueValidateImage": [
-                416,
+                417,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventVenueCreate": [
-                416,
+                417,
                 {
                     "input": [
-                        709,
+                        711,
                         "EventVenueCreateInput!"
                     ]
                 }
             ],
             "eventVenueUpdate": [
-                416,
+                417,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        710,
+                        712,
                         "EventVenueUpdateInput!"
                     ]
                 }
             ],
             "eventVenueDelete": [
-                416,
+                417,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventVenueSeatsUpdate": [
-                376,
+                377,
                 {
                     "venueId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        711,
+                        713,
                         "EventVenueSeatsUpdateInput!"
                     ]
                 }
             ],
             "eventVenueSeatTypeCreate": [
-                412,
+                413,
                 {
                     "venueId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        714,
+                        716,
                         "EventVenueSeatTypeCreateInput!"
                     ]
                 }
             ],
             "eventVenueSeatTypeUpdate": [
-                412,
+                413,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        715,
+                        717,
                         "EventVenueSeatTypeUpdateInput!"
                     ]
                 }
             ],
             "eventVenueSeatTypeDelete": [
-                412,
+                413,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventCalendarGenerate": [
-                410,
+                411,
                 {
                     "input": [
-                        716,
+                        718,
                         "EventCalendarGenerateInput!"
                     ]
                 }
             ],
             "eventWaitlistJoin": [
-                419,
+                420,
                 {
                     "ticketConfigurationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "quantity": [
@@ -12673,50 +12702,50 @@ export default {
                         "Int!"
                     ],
                     "replaceEntryId": [
-                        545
+                        546
                     ]
                 }
             ],
             "eventWaitlistLeave": [
-                419,
+                420,
                 {
                     "entryId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventWaitlistRemoveEntry": [
-                419,
+                420,
                 {
                     "entryId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "eventReservationChangeTickets": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        720,
+                        722,
                         "EventReservationChangeTicketsInput!"
                     ]
                 }
             ],
             "eventReservationReleaseTickets": [
-                382,
+                383,
                 {
                     "reservationId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "reservationTicketIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
@@ -12725,23 +12754,23 @@ export default {
                 1
             ],
             "userGroupInvite": [
-                365,
+                366,
                 {
                     "groupId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "userGroupUpdateName": [
-                367,
+                368,
                 {
                     "groupId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "name": [
@@ -12750,267 +12779,267 @@ export default {
                 }
             ],
             "userGroupUpdateInvite": [
-                365,
+                366,
                 {
                     "groupId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "status": [
-                        366,
+                        367,
                         "UserGroupMemberStatus!"
                     ]
                 }
             ],
             "userGroupDeleteInvite": [
-                365,
+                366,
                 {
                     "groupId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "playerId": [
-                        545
+                        546
                     ]
                 }
             ],
             "shopCreate": [
-                491,
+                492,
                 {
                     "input": [
-                        721,
+                        723,
                         "ShopCreateInput!"
                     ]
                 }
             ],
             "shopUpdate": [
-                491,
+                492,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        722,
+                        724,
                         "ShopUpdateInput!"
                     ]
                 }
             ],
             "shopDelete": [
-                491,
+                492,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "shopCategoryCreate": [
-                481,
+                482,
                 {
                     "input": [
-                        723,
+                        725,
                         "ShopCategoryCreateInput!"
                     ]
                 }
             ],
             "shopCategoryUpdate": [
-                481,
+                482,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        724,
+                        726,
                         "ShopCategoryUpdateInput!"
                     ]
                 }
             ],
             "shopCategoryDelete": [
-                481,
+                482,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "playerShopProductPurshase": [
-                477,
+                478,
                 {
                     "shopId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "paymentConfig": [
-                        725
+                        727
                     ],
                     "input": [
-                        726,
+                        728,
                         "PlayerShopProductPurshaseInput!"
                     ]
                 }
             ],
             "shopProductCreate": [
-                488,
+                489,
                 {
                     "shopId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        728,
+                        730,
                         "ShopProductCreateInput!"
                     ]
                 }
             ],
             "shopProductUpdate": [
-                488,
+                489,
                 {
                     "productId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        729,
+                        731,
                         "ShopProductUpdateInput!"
                     ]
                 }
             ],
             "shopProductDelete": [
-                488,
+                489,
                 {
                     "productId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "itemCreate": [
-                424,
+                425,
                 {
                     "input": [
-                        730,
+                        732,
                         "ItemCreateInput!"
                     ]
                 }
             ],
             "itemUpdate": [
-                424,
+                425,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        731,
+                        733,
                         "ItemUpdateInput!"
                     ]
                 }
             ],
             "itemDelete": [
-                424,
+                425,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "playerItemsUpdate": [
-                427,
+                428,
                 {
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        732,
+                        734,
                         "PlayerItemsUpdateInput!"
                     ]
                 }
             ],
             "itemCategoryCreate": [
-                430,
+                431,
                 {
                     "input": [
-                        734,
+                        736,
                         "ItemCategoryCreateInput!"
                     ]
                 }
             ],
             "itemCategoryUpdate": [
-                430,
+                431,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        735,
+                        737,
                         "ItemCategoryUpdateInput!"
                     ]
                 }
             ],
             "itemCategoryDelete": [
-                430,
+                431,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "playerItemsTransfer": [
-                433,
+                434,
                 {
                     "input": [
-                        736,
+                        738,
                         "PlayerItemsTransferInput!"
                     ]
                 }
             ],
             "currencyCreate": [
-                358,
+                359,
                 {
                     "input": [
-                        738,
+                        740,
                         "CurrencyCreateInput!"
                     ]
                 }
             ],
             "currencyUpdate": [
-                358,
+                359,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        739,
+                        741,
                         "CurrencyUpdateInput!"
                     ]
                 }
             ],
             "currencyDelete": [
-                358,
+                359,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "playerCurrencyUpdate": [
-                361,
+                362,
                 {
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        740,
+                        742,
                         "[PlayerCurrencyUpdateInput!]!"
                     ]
                 }
@@ -13019,7 +13048,7 @@ export default {
                 164,
                 {
                     "input": [
-                        742,
+                        744,
                         "PublishMarketplaceAppInput!"
                     ]
                 }
@@ -13028,11 +13057,11 @@ export default {
                 164,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        743,
+                        745,
                         "UpdateMarketplaceAppInput!"
                     ]
                 }
@@ -13041,7 +13070,7 @@ export default {
                 172,
                 {
                     "input": [
-                        744,
+                        746,
                         "InstallMarketplaceAppInput!"
                     ]
                 }
@@ -13050,7 +13079,7 @@ export default {
                 4,
                 {
                     "marketplaceAppId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13059,7 +13088,7 @@ export default {
                 169,
                 {
                     "input": [
-                        745,
+                        747,
                         "SubmitMarketplaceAppReviewInput!"
                     ]
                 }
@@ -13068,7 +13097,7 @@ export default {
                 177,
                 {
                     "input": [
-                        746,
+                        748,
                         "SetMarketplaceAppPricingInput!"
                     ]
                 }
@@ -13077,7 +13106,7 @@ export default {
                 1,
                 {
                     "input": [
-                        747,
+                        749,
                         "CreateMarketplaceCheckoutInput!"
                     ]
                 }
@@ -13086,11 +13115,11 @@ export default {
                 162,
                 {
                     "marketplaceAppId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        748,
+                        750,
                         "AppCreateReleaseInput!"
                     ]
                 }
@@ -13099,7 +13128,7 @@ export default {
                 163,
                 {
                     "releaseId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13108,16 +13137,16 @@ export default {
                 160,
                 {
                     "releaseId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "platformModuleConfigSet": [
-                450,
+                451,
                 {
                     "input": [
-                        750,
+                        752,
                         "PlatformModuleConfigSetInput!"
                     ]
                 }
@@ -13126,16 +13155,16 @@ export default {
                 4,
                 {
                     "input": [
-                        752,
+                        754,
                         "PlatformModuleConfigDeleteInput!"
                     ]
                 }
             ],
             "entityMetafieldSet": [
-                453,
+                454,
                 {
                     "input": [
-                        753,
+                        755,
                         "SetEntityMetafieldInput!"
                     ]
                 }
@@ -13144,16 +13173,16 @@ export default {
                 4,
                 {
                     "input": [
-                        754,
+                        756,
                         "DeleteEntityMetafieldInput!"
                     ]
                 }
             ],
             "setObjectMetadata": [
-                456,
+                457,
                 {
                     "input": [
-                        755,
+                        757,
                         "SetObjectMetadataInput!"
                     ]
                 }
@@ -13162,29 +13191,29 @@ export default {
                 4,
                 {
                     "input": [
-                        757,
+                        759,
                         "RemoveObjectMetadataInput!"
                     ]
                 }
             ],
             "createCustomFieldDefinition": [
-                462,
+                463,
                 {
                     "input": [
-                        758,
+                        760,
                         "CreateCustomFieldDefinitionInput!"
                     ]
                 }
             ],
             "updateCustomFieldDefinition": [
-                462,
+                463,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        760,
+                        762,
                         "UpdateCustomFieldDefinitionInput!"
                     ]
                 }
@@ -13193,29 +13222,29 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "reorderCustomFieldDefinitions": [
-                462,
+                463,
                 {
                     "objectType": [
-                        459,
+                        460,
                         "ObjectType!"
                     ],
                     "orderedIds": [
-                        545,
+                        546,
                         "[ID!]!"
                     ]
                 }
             ],
             "setCustomFieldValues": [
-                464,
+                465,
                 {
                     "input": [
-                        761,
+                        763,
                         "SetCustomFieldValuesInput!"
                     ]
                 }
@@ -13224,7 +13253,7 @@ export default {
                 172,
                 {
                     "input": [
-                        763,
+                        765,
                         "AppInstallationPinInput!"
                     ]
                 }
@@ -13249,7 +13278,7 @@ export default {
                 89,
                 {
                     "input": [
-                        764,
+                        766,
                         "GuestWardCreateInput!"
                     ]
                 }
@@ -13258,7 +13287,7 @@ export default {
                 4,
                 {
                     "wardPlayerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13267,7 +13296,7 @@ export default {
                 98,
                 {
                     "input": [
-                        765,
+                        767,
                         "GuestProfileCreateInput!"
                     ]
                 }
@@ -13276,11 +13305,11 @@ export default {
                 89,
                 {
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        766,
+                        768,
                         "GuestProfileUpdateInput!"
                     ]
                 }
@@ -13289,11 +13318,11 @@ export default {
                 99,
                 {
                     "guardianPlayerId": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "wardPlayerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13302,7 +13331,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13311,7 +13340,7 @@ export default {
                 100,
                 {
                     "input": [
-                        767,
+                        769,
                         "GuestConfigurationInput!"
                     ]
                 }
@@ -13332,7 +13361,7 @@ export default {
                 97,
                 {
                     "input": [
-                        768,
+                        770,
                         "GuestLinkCreateInput!"
                     ]
                 }
@@ -13341,7 +13370,7 @@ export default {
                 81,
                 {
                     "input": [
-                        770,
+                        771,
                         "GuestLinkRevokeInput!"
                     ]
                 }
@@ -13350,7 +13379,7 @@ export default {
                 81,
                 {
                     "playerId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13359,7 +13388,7 @@ export default {
                 92,
                 {
                     "input": [
-                        771,
+                        772,
                         "GuestEnterInput!"
                     ]
                 }
@@ -13372,7 +13401,7 @@ export default {
                         "String!"
                     ],
                     "values": [
-                        772,
+                        773,
                         "[AppConfigValueInput!]!"
                     ]
                 }
@@ -13381,7 +13410,7 @@ export default {
                 82,
                 {
                     "input": [
-                        586,
+                        587,
                         "AppFunctionCallInput!"
                     ]
                 }
@@ -13390,7 +13419,7 @@ export default {
                 111,
                 {
                     "input": [
-                        773,
+                        774,
                         "CustomPermissionInput!"
                     ]
                 }
@@ -13403,7 +13432,7 @@ export default {
                         "String!"
                     ],
                     "input": [
-                        774,
+                        775,
                         "CustomPermissionUpdateInput!"
                     ]
                 }
@@ -13418,23 +13447,23 @@ export default {
                 }
             ],
             "registrationSeriesCreate": [
-                268,
+                269,
                 {
                     "input": [
-                        775,
+                        776,
                         "RegistrationSeriesCreateInput!"
                     ]
                 }
             ],
             "registrationSeriesUpdate": [
-                268,
+                269,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ],
                     "input": [
-                        776,
+                        777,
                         "RegistrationSeriesUpdateInput!"
                     ]
                 }
@@ -13443,7 +13472,7 @@ export default {
                 4,
                 {
                     "id": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
@@ -13452,23 +13481,23 @@ export default {
                 4,
                 {
                     "seriesId": [
-                        545
+                        546
                     ],
                     "eventIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ],
                     "tournamentIds": [
-                        545,
+                        546,
                         "[ID!]"
                     ]
                 }
             ],
             "organizationModerationUpdate": [
-                454,
+                455,
                 {
                     "input": [
-                        777,
+                        778,
                         "OrganizationModerationInput!"
                     ]
                 }
@@ -13488,10 +13517,10 @@ export default {
                 31
             ],
             "stepConfiguration": [
-                518
+                519
             ],
             "tournamentConfiguration": [
-                527
+                528
             ],
             "__typename": [
                 1
@@ -13499,24 +13528,28 @@ export default {
         },
         "LeaderboardRegisterPlayerScoreInput": {
             "leaderboardId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "score": [
+                593
+            ],
+            "value": [
                 17
             ],
             "mode": [
-                592
+                594
             ],
             "seasonId": [
-                545
+                546
             ],
             "__typename": [
                 1
             ]
         },
+        "PositiveInt": {},
         "LeaderboardScoreMode": {},
         "CreateLeaderboardInput": {
             "name": [
@@ -13605,16 +13638,16 @@ export default {
         },
         "CreateLeaderboardFeedInput": {
             "leaderboardId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "stepId": [
-                545
+                546
             ],
             "seasonId": [
-                545
+                546
             ],
             "winPoints": [
                 17
@@ -13640,7 +13673,7 @@ export default {
         },
         "UpdateLeaderboardFeedInput": {
             "seasonId": [
-                545
+                546
             ],
             "winPoints": [
                 17
@@ -13672,7 +13705,7 @@ export default {
                 1
             ],
             "configuration": [
-                603
+                605
             ],
             "__typename": [
                 1
@@ -13680,7 +13713,7 @@ export default {
         },
         "OrganizationConfigurationInput": {
             "customFields": [
-                510
+                511
             ],
             "__typename": [
                 1
@@ -13694,7 +13727,7 @@ export default {
                 1
             ],
             "configuration": [
-                603
+                605
             ],
             "__typename": [
                 1
@@ -13705,7 +13738,7 @@ export default {
                 1
             ],
             "permissions": [
-                509
+                510
             ],
             "__typename": [
                 1
@@ -13713,16 +13746,16 @@ export default {
         },
         "SetOrganizationMembershipInput": {
             "userId": [
-                545
+                546
             ],
             "email": [
                 76
             ],
             "permissions": [
-                509
+                510
             ],
             "groupId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -13730,7 +13763,7 @@ export default {
         },
         "DeleteOrganizationMembershipInput": {
             "userId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -13753,16 +13786,16 @@ export default {
                 1
             ],
             "identityProviderId": [
-                545
+                546
             ],
             "name": [
                 1
             ],
             "oauth2Configuration": [
-                609
+                611
             ],
             "openidConfiguration": [
-                610
+                612
             ],
             "__typename": [
                 1
@@ -13773,7 +13806,7 @@ export default {
                 1
             ],
             "dataRetrievers": [
-                508
+                509
             ],
             "issuer": [
                 1
@@ -13811,7 +13844,7 @@ export default {
                 1
             ],
             "dataRetrievers": [
-                508
+                509
             ],
             "issuer": [
                 1
@@ -13852,10 +13885,10 @@ export default {
                 1
             ],
             "oauth2Configuration": [
-                609
+                611
             ],
             "openidConfiguration": [
-                610
+                612
             ],
             "__typename": [
                 1
@@ -13942,7 +13975,7 @@ export default {
                 1
             ],
             "extensions": [
-                615
+                617
             ],
             "webhookUrl": [
                 1
@@ -13954,28 +13987,28 @@ export default {
                 1
             ],
             "frontendModules": [
-                617
+                619
             ],
             "config": [
-                621
-            ],
-            "customPermissions": [
-                622
-            ],
-            "storage": [
                 623
             ],
-            "operations": [
+            "customPermissions": [
+                624
+            ],
+            "storage": [
                 625
             ],
-            "emailTemplates": [
-                626
-            ],
-            "auditTypes": [
+            "operations": [
                 627
             ],
-            "functions": [
+            "emailTemplates": [
+                628
+            ],
+            "auditTypes": [
                 629
+            ],
+            "functions": [
+                631
             ],
             "codeAuthorized": [
                 1
@@ -13995,7 +14028,7 @@ export default {
                 1
             ],
             "size": [
-                616
+                618
             ],
             "__typename": [
                 1
@@ -14029,10 +14062,10 @@ export default {
                 1
             ],
             "propsSchema": [
-                618
+                620
             ],
             "events": [
-                620
+                622
             ],
             "__typename": [
                 1
@@ -14058,7 +14091,7 @@ export default {
                 1
             ],
             "options": [
-                619
+                621
             ],
             "param": [
                 1
@@ -14143,7 +14176,7 @@ export default {
         },
         "AppStorageDeclInput": {
             "collections": [
-                624
+                626
             ],
             "__typename": [
                 1
@@ -14190,7 +14223,7 @@ export default {
                 1
             ],
             "fields": [
-                628
+                630
             ],
             "__typename": [
                 1
@@ -14210,10 +14243,10 @@ export default {
                 1
             ],
             "fields": [
-                628
+                630
             ],
             "items": [
-                628
+                630
             ],
             "maxLength": [
                 81
@@ -14236,7 +14269,7 @@ export default {
                 1
             ],
             "trigger": [
-                630
+                632
             ],
             "invoker": [
                 139
@@ -14245,16 +14278,16 @@ export default {
                 140
             ],
             "input": [
-                628
+                630
             ],
             "output": [
-                628
+                630
             ],
             "preload": [
-                631
+                633
             ],
             "requires": [
-                633
+                635
             ],
             "__typename": [
                 1
@@ -14306,7 +14339,7 @@ export default {
                 1
             ],
             "vars": [
-                632
+                634
             ],
             "__typename": [
                 1
@@ -14384,10 +14417,10 @@ export default {
                 1
             ],
             "permissions": [
-                509
+                510
             ],
             "groupId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -14406,10 +14439,10 @@ export default {
                 49
             ],
             "playerIds": [
-                545
+                546
             ],
             "variables": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -14417,10 +14450,10 @@ export default {
         },
         "EmailSendFromCustomInput": {
             "emailField": [
-                523
+                524
             ],
             "playerIds": [
-                545
+                546
             ],
             "subject": [
                 1
@@ -14480,13 +14513,13 @@ export default {
                 1
             ],
             "ownerId": [
-                545
+                546
             ],
             "organizationCustomId": [
                 1
             ],
             "customFields": [
-                644
+                646
             ],
             "__typename": [
                 1
@@ -14511,13 +14544,13 @@ export default {
                 1
             ],
             "ownerId": [
-                545
+                546
             ],
             "organizationCustomId": [
                 1
             ],
             "customFields": [
-                644
+                646
             ],
             "__typename": [
                 1
@@ -14531,7 +14564,7 @@ export default {
                 1
             ],
             "customFields": [
-                644
+                646
             ],
             "__typename": [
                 1
@@ -14560,7 +14593,7 @@ export default {
                 11
             ],
             "configuration": [
-                648
+                650
             ],
             "__typename": [
                 1
@@ -14568,10 +14601,10 @@ export default {
         },
         "UpdateTournamentConfigurationOrImportFromIdInput": {
             "fromId": [
-                545
+                546
             ],
             "configuration": [
-                649
+                651
             ],
             "__typename": [
                 1
@@ -14594,10 +14627,10 @@ export default {
                 46
             ],
             "registrationConditions": [
-                526
+                527
             ],
             "customFields": [
-                510
+                511
             ],
             "__typename": [
                 1
@@ -14626,7 +14659,7 @@ export default {
                 11
             ],
             "configuration": [
-                648
+                650
             ],
             "__typename": [
                 1
@@ -14643,10 +14676,10 @@ export default {
                 17
             ],
             "type": [
-                265
+                266
             ],
             "properties": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -14654,13 +14687,13 @@ export default {
         },
         "SeedStepInput": {
             "stepId": [
-                545
+                546
             ],
             "orderedTeamIds": [
-                545
+                546
             ],
             "pins": [
-                653
+                655
             ],
             "__typename": [
                 1
@@ -14668,13 +14701,13 @@ export default {
         },
         "SeedingPinInput": {
             "teamId": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "gameId": [
-                545
+                546
             ],
             "slotIndex": [
                 81
@@ -14685,13 +14718,13 @@ export default {
         },
         "SeedStepLegacyInput": {
             "stepId": [
-                545
+                546
             ],
             "automaticSeeding": [
-                655
+                657
             ],
             "manualSeeding": [
-                658
+                660
             ],
             "__typename": [
                 1
@@ -14699,13 +14732,13 @@ export default {
         },
         "AutomaticSeedingInput": {
             "seedingMechanism": [
-                656
+                658
             ],
             "groupRepartitionMechanism": [
-                657
+                659
             ],
             "teams": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -14715,7 +14748,7 @@ export default {
         "GroupRepartitionMechanism": {},
         "ManualSeedingInput": {
             "groups": [
-                659
+                661
             ],
             "__typename": [
                 1
@@ -14723,10 +14756,10 @@ export default {
         },
         "ManualSeedingGroupInput": {
             "group": [
-                545
+                546
             ],
             "teams": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -14734,16 +14767,16 @@ export default {
         },
         "UpdateMatchScoreInput": {
             "teamId": [
-                545
+                546
             ],
             "variables": [
-                661
+                663
             ],
             "forcedScoreValue": [
                 17
             ],
             "status": [
-                281
+                282
             ],
             "__typename": [
                 1
@@ -14762,7 +14795,7 @@ export default {
         },
         "RegisterCustomTeamsInput": {
             "customTeams": [
-                663
+                665
             ],
             "__typename": [
                 1
@@ -14776,13 +14809,13 @@ export default {
                 1
             ],
             "customFields": [
-                511
+                512
             ],
             "fromExistingTeamId": [
-                545
+                546
             ],
             "members": [
-                664
+                666
             ],
             "status": [
                 59
@@ -14793,10 +14826,10 @@ export default {
         },
         "CustomTeamMemberInput": {
             "playerId": [
-                545
+                546
             ],
             "player": [
-                643
+                645
             ],
             "__typename": [
                 1
@@ -14810,10 +14843,10 @@ export default {
                 1
             ],
             "customFields": [
-                511
+                512
             ],
             "fromExistingTeamId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -14827,7 +14860,7 @@ export default {
                 1
             ],
             "customFields": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -14835,13 +14868,13 @@ export default {
         },
         "TournamentAdminUpsertInput": {
             "tournamentId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "permissions": [
-                285
+                286
             ],
             "__typename": [
                 1
@@ -14849,10 +14882,10 @@ export default {
         },
         "TournamentAdminDeleteInput": {
             "tournamentId": [
-                545
+                546
             ],
             "accountId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -14860,13 +14893,13 @@ export default {
         },
         "OpenPoolCreateMatchInput": {
             "stepId": [
-                545
+                546
             ],
             "teamIds": [
-                545
+                546
             ],
             "groupId": [
-                545
+                546
             ],
             "label": [
                 1
@@ -14880,10 +14913,10 @@ export default {
         },
         "TournamentTeamMemberAddInput": {
             "teamId": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "moveFromOtherTeam": [
                 4
@@ -14900,16 +14933,16 @@ export default {
         },
         "CreateStepRuleSetInput": {
             "scoring": [
-                672
-            ],
-            "advancementRules": [
                 674
             ],
-            "crossStepRules": [
+            "advancementRules": [
                 676
             ],
-            "structureTemplate": [
+            "crossStepRules": [
                 678
+            ],
+            "structureTemplate": [
+                680
             ],
             "__typename": [
                 1
@@ -14917,7 +14950,7 @@ export default {
         },
         "CreateScoringInput": {
             "aggregation": [
-                294
+                295
             ],
             "formula": [
                 1
@@ -14935,7 +14968,7 @@ export default {
                 81
             ],
             "tiebreakers": [
-                673
+                675
             ],
             "__typename": [
                 1
@@ -14946,13 +14979,13 @@ export default {
                 81
             ],
             "type": [
-                291
+                292
             ],
             "formula": [
                 1
             ],
             "sortOrder": [
-                292
+                293
             ],
             "__typename": [
                 1
@@ -14978,7 +15011,7 @@ export default {
                 1
             ],
             "actions": [
-                675
+                677
             ],
             "autoExecute": [
                 4
@@ -14987,7 +15020,7 @@ export default {
                 4
             ],
             "purpose": [
-                289
+                290
             ],
             "__typename": [
                 1
@@ -14995,7 +15028,7 @@ export default {
         },
         "RuleActionInput": {
             "type": [
-                287
+                288
             ],
             "script": [
                 1
@@ -15006,16 +15039,16 @@ export default {
         },
         "CreateCrossStepRuleInput": {
             "sourceStepId": [
-                545
+                546
             ],
             "sourceRelative": [
-                302
+                303
             ],
             "dataSource": [
                 201
             ],
             "usage": [
-                677
+                679
             ],
             "__typename": [
                 1
@@ -15023,7 +15056,7 @@ export default {
         },
         "CrossStepUsageInput": {
             "type": [
-                300
+                301
             ],
             "condition": [
                 1
@@ -15037,7 +15070,7 @@ export default {
         },
         "CreateStructureTemplateInput": {
             "groupTemplates": [
-                679
+                681
             ],
             "__typename": [
                 1
@@ -15060,7 +15093,7 @@ export default {
                 1
             ],
             "roundTemplates": [
-                680
+                682
             ],
             "bestOfExpr": [
                 1
@@ -15083,7 +15116,7 @@ export default {
                 81
             ],
             "gameTemplates": [
-                681
+                683
             ],
             "__typename": [
                 1
@@ -15132,7 +15165,7 @@ export default {
                 1
             ],
             "parameters": [
-                683
+                685
             ],
             "__typename": [
                 1
@@ -15143,7 +15176,7 @@ export default {
                 1
             ],
             "type": [
-                305
+                306
             ],
             "required": [
                 4
@@ -15169,7 +15202,7 @@ export default {
                 1
             ],
             "parameters": [
-                683
+                685
             ],
             "__typename": [
                 1
@@ -15183,7 +15216,7 @@ export default {
                 152
             ],
             "config": [
-                530
+                531
             ],
             "__typename": [
                 1
@@ -15191,7 +15224,7 @@ export default {
         },
         "PlatformFileUpdateInput": {
             "config": [
-                530
+                531
             ],
             "__typename": [
                 1
@@ -15202,7 +15235,7 @@ export default {
                 1
             ],
             "configuration": [
-                540
+                541
             ],
             "appId": [
                 1
@@ -15219,7 +15252,7 @@ export default {
                 1
             ],
             "configuration": [
-                540
+                541
             ],
             "appId": [
                 1
@@ -15260,10 +15293,10 @@ export default {
                 1
             ],
             "socialLinks": [
-                690
+                692
             ],
             "sections": [
-                691
+                693
             ],
             "__typename": [
                 1
@@ -15333,7 +15366,7 @@ export default {
         },
         "OrganizationSubscriptionItemUpdateInput": {
             "subscriptionItemId": [
-                545
+                546
             ],
             "count": [
                 17
@@ -15344,7 +15377,7 @@ export default {
         },
         "OrganizationSkillRatingsRegisterMatchInput": {
             "teams": [
-                696
+                698
             ],
             "__typename": [
                 1
@@ -15352,7 +15385,7 @@ export default {
         },
         "OrganizationSkillRatingsRegisterMatchTeamInput": {
             "players": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15366,10 +15399,10 @@ export default {
                 1
             ],
             "type": [
-                500
+                501
             ],
             "configuration": [
-                544
+                545
             ],
             "__typename": [
                 1
@@ -15383,10 +15416,10 @@ export default {
                 1
             ],
             "type": [
-                500
+                501
             ],
             "configuration": [
-                544
+                545
             ],
             "__typename": [
                 1
@@ -15415,13 +15448,13 @@ export default {
                 11
             ],
             "configuration": [
-                536
+                537
             ],
             "eventVenueId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15450,13 +15483,13 @@ export default {
                 11
             ],
             "configuration": [
-                536
+                537
             ],
             "eventVenueId": [
-                545
+                546
             ],
             "tournamentId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15473,7 +15506,7 @@ export default {
                 17
             ],
             "currency": [
-                407
+                408
             ],
             "maxCount": [
                 17
@@ -15482,13 +15515,13 @@ export default {
                 4
             ],
             "eventId": [
-                545
+                546
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "configuration": [
-                537
+                538
             ],
             "startsAt": [
                 11
@@ -15500,10 +15533,10 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "state": [
-                408
+                409
             ],
             "__typename": [
                 1
@@ -15520,7 +15553,7 @@ export default {
                 17
             ],
             "currency": [
-                407
+                408
             ],
             "maxCount": [
                 17
@@ -15529,10 +15562,10 @@ export default {
                 4
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "configuration": [
-                537
+                538
             ],
             "startsAt": [
                 11
@@ -15544,10 +15577,10 @@ export default {
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "state": [
-                408
+                409
             ],
             "__typename": [
                 1
@@ -15555,7 +15588,7 @@ export default {
         },
         "EventReservationRegisterTicketsInput": {
             "tickets": [
-                704
+                706
             ],
             "groupName": [
                 1
@@ -15566,13 +15599,13 @@ export default {
         },
         "EventReservationRegisterTicketInput": {
             "ticketConfigurationId": [
-                545
+                546
             ],
             "quantity": [
                 17
             ],
             "reservedSeats": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15589,7 +15622,7 @@ export default {
                 1
             ],
             "uiMode": [
-                706
+                708
             ],
             "__typename": [
                 1
@@ -15598,10 +15631,10 @@ export default {
         "StripeUiMode": {},
         "EventReservationTicketConfigurationInput": {
             "ticketId": [
-                545
+                546
             ],
             "customFields": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -15609,13 +15642,13 @@ export default {
         },
         "EventReservationUpdateTicketsInput": {
             "ticketIdsToRelease": [
-                545
+                546
             ],
             "ticketIdsToAdd": [
-                704
+                706
             ],
             "ticketConfigurations": [
-                707
+                709
             ],
             "__typename": [
                 1
@@ -15681,13 +15714,13 @@ export default {
         },
         "EventVenueSeatsUpdateInput": {
             "updateSeats": [
-                712
+                714
             ],
             "createSeats": [
-                713
+                715
             ],
             "deleteSeats": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15698,13 +15731,13 @@ export default {
                 1
             ],
             "configuration": [
-                533
+                534
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "id": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15715,10 +15748,10 @@ export default {
                 1
             ],
             "configuration": [
-                533
+                534
             ],
             "seatTypeId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15732,7 +15765,7 @@ export default {
                 1
             ],
             "configuration": [
-                538
+                539
             ],
             "__typename": [
                 1
@@ -15746,7 +15779,7 @@ export default {
                 1
             ],
             "configuration": [
-                538
+                539
             ],
             "__typename": [
                 1
@@ -15754,16 +15787,16 @@ export default {
         },
         "EventCalendarGenerateInput": {
             "days": [
-                717
-            ],
-            "slots": [
-                718
-            ],
-            "event": [
                 719
             ],
+            "slots": [
+                720
+            ],
+            "event": [
+                721
+            ],
             "registrationSeriesId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15771,16 +15804,16 @@ export default {
         },
         "EventCalendarDayInput": {
             "venueId": [
-                545
+                546
             ],
             "date": [
                 1
             ],
             "tournamentId": [
-                545
+                546
             ],
             "slots": [
-                718
+                720
             ],
             "__typename": [
                 1
@@ -15826,7 +15859,7 @@ export default {
                 1
             ],
             "configuration": [
-                536
+                537
             ],
             "startRegistrationsAt": [
                 11
@@ -15843,10 +15876,10 @@ export default {
         },
         "EventReservationChangeTicketsInput": {
             "targetEventId": [
-                545
+                546
             ],
             "tickets": [
-                704
+                706
             ],
             "__typename": [
                 1
@@ -15863,7 +15896,7 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -15880,7 +15913,7 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -15897,10 +15930,10 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "shopId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -15917,7 +15950,7 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -15934,7 +15967,7 @@ export default {
                 1
             ],
             "uiMode": [
-                706
+                708
             ],
             "__typename": [
                 1
@@ -15942,7 +15975,7 @@ export default {
         },
         "PlayerShopProductPurshaseInput": {
             "items": [
-                727
+                729
             ],
             "__typename": [
                 1
@@ -15950,7 +15983,7 @@ export default {
         },
         "PlayerShopProductPurshaseItemInput": {
             "shopProductId": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -15970,28 +16003,28 @@ export default {
                 1
             ],
             "categoryId": [
-                545
+                546
             ],
             "price": [
                 17
             ],
             "configuration": [
-                541
+                542
             ],
             "metadata": [
-                511
+                512
             ],
             "visibleAt": [
                 11
             ],
             "currency": [
-                407
+                408
             ],
             "items": [
-                543
+                544
             ],
             "currencyPrices": [
-                542
+                543
             ],
             "__typename": [
                 1
@@ -16008,28 +16041,28 @@ export default {
                 1
             ],
             "categoryId": [
-                545
+                546
             ],
             "price": [
                 17
             ],
             "configuration": [
-                541
+                542
             ],
             "metadata": [
-                511
+                512
             ],
             "visibleAt": [
                 11
             ],
             "currency": [
-                407
+                408
             ],
             "items": [
-                543
+                544
             ],
             "currencyPrices": [
-                542
+                543
             ],
             "__typename": [
                 1
@@ -16046,10 +16079,10 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "categoryId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -16066,10 +16099,10 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "categoryId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -16077,7 +16110,7 @@ export default {
         },
         "PlayerItemsUpdateInput": {
             "items": [
-                733
+                735
             ],
             "__typename": [
                 1
@@ -16085,7 +16118,7 @@ export default {
         },
         "PlayerItemsUpdateItemInput": {
             "itemId": [
-                545
+                546
             ],
             "set": [
                 81
@@ -16111,7 +16144,7 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -16128,7 +16161,7 @@ export default {
                 1
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -16136,13 +16169,13 @@ export default {
         },
         "PlayerItemsTransferInput": {
             "fromPlayerId": [
-                545
+                546
             ],
             "toPlayerId": [
-                545
+                546
             ],
             "items": [
-                737
+                739
             ],
             "__typename": [
                 1
@@ -16150,7 +16183,7 @@ export default {
         },
         "PlayerItemsTransferItemInput": {
             "itemId": [
-                545
+                546
             ],
             "quantity": [
                 81
@@ -16176,7 +16209,7 @@ export default {
                 4
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -16199,7 +16232,7 @@ export default {
                 4
             ],
             "metadata": [
-                511
+                512
             ],
             "__typename": [
                 1
@@ -16207,7 +16240,7 @@ export default {
         },
         "PlayerCurrencyUpdateInput": {
             "items": [
-                741
+                743
             ],
             "__typename": [
                 1
@@ -16215,7 +16248,7 @@ export default {
         },
         "PlayerCurrencyUpdateItemInput": {
             "currencyId": [
-                545
+                546
             ],
             "forceBalance": [
                 17
@@ -16232,10 +16265,10 @@ export default {
         },
         "PublishMarketplaceAppInput": {
             "organizationAppId": [
-                545
+                546
             ],
             "manifest": [
-                614
+                616
             ],
             "name": [
                 1
@@ -16274,7 +16307,7 @@ export default {
                 166
             ],
             "allowedOrganizationIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -16282,7 +16315,7 @@ export default {
         },
         "UpdateMarketplaceAppInput": {
             "manifest": [
-                614
+                616
             ],
             "name": [
                 1
@@ -16321,7 +16354,7 @@ export default {
                 166
             ],
             "allowedOrganizationIds": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -16329,7 +16362,7 @@ export default {
         },
         "InstallMarketplaceAppInput": {
             "marketplaceAppId": [
-                545
+                546
             ],
             "grantedPermissions": [
                 1
@@ -16340,7 +16373,7 @@ export default {
         },
         "SubmitMarketplaceAppReviewInput": {
             "marketplaceAppId": [
-                545
+                546
             ],
             "rating": [
                 81
@@ -16357,7 +16390,7 @@ export default {
         },
         "SetMarketplaceAppPricingInput": {
             "marketplaceAppId": [
-                545
+                546
             ],
             "type": [
                 178
@@ -16377,7 +16410,7 @@ export default {
         },
         "CreateMarketplaceCheckoutInput": {
             "marketplaceAppId": [
-                545
+                546
             ],
             "successUrl": [
                 1
@@ -16394,7 +16427,7 @@ export default {
                 1
             ],
             "manifest": [
-                614
+                616
             ],
             "releaseNotes": [
                 1
@@ -16412,7 +16445,7 @@ export default {
                 81
             ],
             "files": [
-                749
+                751
             ],
             "__typename": [
                 1
@@ -16434,16 +16467,16 @@ export default {
         },
         "PlatformModuleConfigSetInput": {
             "platformId": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "moduleName": [
                 1
             ],
             "props": [
-                751
+                753
             ],
             "__typename": [
                 1
@@ -16462,10 +16495,10 @@ export default {
         },
         "PlatformModuleConfigDeleteInput": {
             "platformId": [
-                545
+                546
             ],
             "marketplaceAppId": [
-                545
+                546
             ],
             "moduleName": [
                 1
@@ -16482,7 +16515,7 @@ export default {
                 1
             ],
             "entityId": [
-                545
+                546
             ],
             "key": [
                 1
@@ -16502,7 +16535,7 @@ export default {
                 1
             ],
             "entityId": [
-                545
+                546
             ],
             "key": [
                 1
@@ -16513,13 +16546,13 @@ export default {
         },
         "SetObjectMetadataInput": {
             "objectType": [
-                459
+                460
             ],
             "objectId": [
-                545
+                546
             ],
             "entries": [
-                756
+                758
             ],
             "__typename": [
                 1
@@ -16533,10 +16566,10 @@ export default {
                 1
             ],
             "type": [
-                457
+                458
             ],
             "visibility": [
-                458
+                459
             ],
             "__typename": [
                 1
@@ -16544,10 +16577,10 @@ export default {
         },
         "RemoveObjectMetadataInput": {
             "objectType": [
-                459
+                460
             ],
             "objectId": [
-                545
+                546
             ],
             "keys": [
                 1
@@ -16558,7 +16591,7 @@ export default {
         },
         "CreateCustomFieldDefinitionInput": {
             "objectType": [
-                459
+                460
             ],
             "key": [
                 1
@@ -16570,7 +16603,7 @@ export default {
                 1
             ],
             "type": [
-                463
+                464
             ],
             "required": [
                 4
@@ -16588,7 +16621,7 @@ export default {
                 21
             ],
             "options": [
-                759
+                761
             ],
             "defaultValue": [
                 1
@@ -16637,7 +16670,7 @@ export default {
                 21
             ],
             "options": [
-                759
+                761
             ],
             "defaultValue": [
                 1
@@ -16654,13 +16687,13 @@ export default {
         },
         "SetCustomFieldValuesInput": {
             "objectType": [
-                459
+                460
             ],
             "objectId": [
-                545
+                546
             ],
             "fields": [
-                762
+                764
             ],
             "deleteKeys": [
                 1
@@ -16719,7 +16752,7 @@ export default {
                 90
             ],
             "guardianPlayerId": [
-                545
+                546
             ],
             "__typename": [
                 1
@@ -16758,7 +16791,7 @@ export default {
         },
         "GuestLinkCreateInput": {
             "playerId": [
-                545
+                546
             ],
             "purpose": [
                 1
@@ -16767,7 +16800,7 @@ export default {
                 11
             ],
             "maxUses": [
-                769
+                593
             ],
             "data": [
                 1
@@ -16779,13 +16812,12 @@ export default {
                 1
             ]
         },
-        "PositiveInt": {},
         "GuestLinkRevokeInput": {
             "id": [
-                545
+                546
             ],
             "playerId": [
-                545
+                546
             ],
             "purpose": [
                 1
@@ -16861,7 +16893,7 @@ export default {
                 4
             ],
             "releasePolicy": [
-                269
+                270
             ],
             "__typename": [
                 1
@@ -16884,7 +16916,7 @@ export default {
                 4
             ],
             "releasePolicy": [
-                269
+                270
             ],
             "__typename": [
                 1
@@ -16903,36 +16935,36 @@ export default {
         },
         "Subscription": {
             "validationProgress": [
-                342,
+                343,
                 {
                     "jobId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "validationEvents": [
-                344,
+                345,
                 {
                     "jobId": [
-                        545,
+                        546,
                         "ID!"
                     ]
                 }
             ],
             "journalEntryAdded": [
-                437,
+                438,
                 {
                     "filters": [
-                        566
+                        567
                     ]
                 }
             ],
             "presenceUserConnected": [
-                474
+                475
             ],
             "presenceUserDisconnected": [
-                476
+                477
             ],
             "__typename": [
                 1
